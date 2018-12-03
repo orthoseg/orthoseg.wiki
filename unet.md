@@ -1,4 +1,3 @@
-# basic unet impelementation by zhixuhao
-This unet implementation is based on the code written by [zhixuhao](https://github.com/zhixuhao/unet).
+# Standard unet
+The "standard" unet as is was originally presented in the paper [here](https://arxiv.org/abs/1505.04597). Inspired by the following [article](https://www.microsoft.com/developerblog/2018/07/05/satellite-images-segmentation-sustainable-farming/) I also tested the impact of initialising the weights of the 4 first layers with a trained VGG16.
 
-The code was changed in some ways, but the most important change was to add an option to initialize the weights using the compatible vgg16 layers trained on imagenet. Inspiration for this was found [here](https://www.microsoft.com/developerblog/2018/07/05/satellite-images-segmentation-sustainable-farming/).
