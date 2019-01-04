@@ -1,5 +1,7 @@
 This is a step by step guide on how to train a network to segment certain features using the auto_segment scripts.
 
+Remark: this is under construction!!!
+
 1. Basic preparations for your segmentation project
    1. Make a copy of run_greenhouse.py
    2. Edit the following variables to your liking/needs:
