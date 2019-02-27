@@ -1,3 +1,5 @@
-Welcome to the auto_segment wiki!
+Welcome to the Ortho Segmentation wiki!
 
-I'm just testing here if this might be a practical way to document the approach for my segmentation efforts.
+As the name implies, the purpose of the scripts is to help you segment orthophotos.
+
+This documentation is still under construction...
