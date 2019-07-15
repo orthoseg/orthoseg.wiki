@@ -21,6 +21,18 @@ Remark: this is under construction!!!
       1. Create a shape file for the test data (name: "{subject}_testlabels.shp"), with the same columns as the train shapefile.
 
 1. Create + optimize your training dataset by iterating the training process as much as needed
+   1. Add samples to the input for the training. There are different strategies possible to find good examples to add.
+      1. For the initial examples, you can use an existing dataset or just zoom to random locations distributed over the territory you want to. 
+      1. After you did a training run, you can look to the current predictions to look for ways to improve the training data:
+         * Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough or errors in setting the usebounds or burninmask columns. If errors are found, correct them in "{subject}_trainlabels.shp". Remarks:
+            * If you open the directory with the predictions and set the view to ag. "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
+            * The file names of the predictions are prefixed with the percentage overlap between the mask and the prediction, so examples with problems will be shown first in the directory. 
+         * Check the predictions on the validation images the same way.
+         * If available, check the predictions on the test images
+         * Check the predictions on the "random" test images. These are especially useful to find false positives: locations that are segmented as being the "subject", but they are actually something else. Because there aren't masks available for them, these prediction file names are prefixed with the percentage of white pixels, so the ones with the biggest potential errors will be shown first.
+      1. If a run has been done on the entire territory, a vectorized file of the segmentation will be available. Using this, there are several options to look for new examples using it:
+         * Do overlays with existing datasets that can help to find missing examples.
+         * Check locations in a random way distributed on the territory to find segmentation errors.
    1. Add samples to the train shapefile. these are the digitizations that will actually be used to train the neural network:
       * descr (text): in this column you can give an (optional) short description of the example
       * usebounds (integer, 0 or 1): if value is 1, the location of the feature will be used later in the process to create a "train" image + mask there. More specific: 
@@ -40,12 +52,4 @@ Remark: this is under construction!!!
             * the test images based on the test labels shapefile (<project_dir>\training\test")
             * random test images (<project_dir>\training\test_random")
 (<project_dir>\training\test_all_known_input...")
-      1. Now the script is ready you can look to all the predictions to look for ways to improve the training data:
-         * Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough or errors in setting the usebounds or burninmask columns. If errors are found, correct them in "{subject}_trainlabels.shp". Remarks:
-            * If you open the directory with the predictions and set the view to ag. "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
-            * The file names of the predictions are prefixed with the percentage overlap between the mask and the prediction, so examples with problems will be shown first in the directory. 
-         * Check the predictions on the validation images the same way.
-         * If available, check the predictions on the 
-         * Check the predictions of the random test images. These are especially usefull to find false positives: locations that are segmented as being the "subject", but they are actually something else. Because there aren't masks available for them, these prediction file names are prefixed with the percentage of white pixels, so the ones with the biggest potential errors will be shown first.
-
-1. Run prediction on the entire territory you want
+   1. If the result is already of good enough quality, you can run a prediction on the entire territory.
