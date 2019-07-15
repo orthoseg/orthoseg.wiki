@@ -11,19 +11,25 @@ Remark: this is under construction!!!
       * segment_subject: this is your subject you want to be segmented, eg. water, roads,...
       * WMS_SERVER_URL: the URL to the WMS server you want to get your images from
    1. Create the "project directory" for the project: {base_dir}\{segment_subject}
+   1. Prepare the training input directory
+      1. Create a subdirectory "input_labels" in the project directory for the training data
+      1. Create a shapefile for the train data (name: "{subject}_trainlabels.shp"). The shape file needs to have the following columns:
+         * descr (text)
+         * usebounds (integer, 0 or 1)
+         * burninmask: (integer, 0 or 1)
+      1. Create a shape file for the validation data (name: "{subject}_validationlabels.shp"), with the same columns as the train shapefile.
+      1. Create a shape file for the test data (name: "{subject}_testlabels.shp"), with the same columns as the train shapefile.
 
-1. Create your initial training labels
-   1. Create a subdirectory "input_labels" in the project directory
-   1. Create a shape file (name: "{subject}_trainlabels.shp") with +- 100 examples of the subject you want to segment. It is important to digitize the examples as detailed as possible to have the best result. The shape file needs to have the following columns:
+1. Create + optimize your training dataset by iterating the training process as much as needed
+   1. Add samples to the train shapefile. these are the digitizations that will actually be used to train the neural network:
       * descr (text): in this column you can give an (optional) short description of the example
       * usebounds (integer, 0 or 1): if value is 1, the location of the feature will be used later in the process to create a "train" image + mask there. More specific: 
          * the train image generated will be 20 pixels to the left and down of the left-bottom corner of the bounding box of the feature. 
          * train images can't/won't overlap: when looping through the features, if an image to be generated would overlap with an already generated image, it will be skipped.
       * burninmask: (integer, 0 or 1): if value is 1, the feature is treated as a positive example for the subject and will be burned in the masks generated. If the value is 0, the location can be used (if usebounds = 1), but the geometry won't be used to burn in the mask. This way you can define "negative" examples for the training to evade false positives of the subject. Typically you won't define those in the initial set, but it will be necessary to add them when optimizing later on.
-   1. The same way, create a shape file (name: "{subject}_validationlabels.shp") with +- 30 examples of the subject you want to segment as validation dataset.
-   1. Optional: if you have more examples of the subject available (even not in perfect quality), it can be useful to put them in a shape file with test cases (name: "{subject}_testlabels.shp").
-1. Optimize your training dataset by iterating the training process as much as needed
-   1. Once you have the initial training dataset, you can start iterating to improve it:
+   1. Add samples to the validation shapefile: ideally, digitize +- 10% to 20% of the number of parcels in the train shapefile in the validation shapefile. These will be used to validate that the training isn't specialising too much on the training examples. The best results are obtained if the validation samples are typical examples, don't include very difficult ones. 
+   1. Optionally, you can add samples to the test shapefile. They aren't used in the training process, but after the training run the segementation will be applied to them including reporting. Eg. if you have an existing dataset with examples of moderate quality or if you encounter situations you are not sure about, you can digitize them here.
+   1. Once you have add a meaningful number of extra number of examples, you can do a new training run:
       1. Run script "run_<segmentation_subject>.py". This script will:
          1. Based on the shape files the train, validation and (optional) test images are generated using the WMS server provided. Corresponding masks are generated as well. If the shape files have changed since the last run, the train/validation images will be automatically regenerated.
          1. If the random test files don't exist yet, create those. 
