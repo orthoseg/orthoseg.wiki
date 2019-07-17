@@ -1,12 +1,12 @@
-Creating training data is an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,...
+You can use any GIS tool you want to create the training data, as long as the result can be saved as shape files with the columns described in the section "technical preparation". I personally use QGIS on a windows computer, but even though in some cases I might give specific instructions based on the environment I use, I'm sure valid alternatives exist using any other GIS tool on eg. linux.
 
-So the following steps need to be iterated over till you are happy with the results...
+Creating training data is - in my experience - an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,... So, the following steps need to be iterated over till you are happy with the results:
 
 1. Add samples to the input for the training. There are different strategies possible to find good examples to add.
-   1. For the initial examples, you can use an existing dataset or just zoom to random locations distributed over the territory you want to. 
-   1. After you did a training run, you can look to the current predictions to look for ways to improve the training data:
+   1. For the initial examples, you can use an existing dataset or just zoom to random locations distributed over the territory you want to segment. 
+   1. If you already did a training run, you can use the current predictions to look for ways to improve the training data:
       * Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough or errors in setting the usebounds or burninmask columns. If errors are found, correct them in "{subject}_trainlabels.shp". Remarks:
-         * If you open the directory with the predictions and set the view to ag. "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
+         * If you open the directory with the predictions and set the view in eg. "Windows explorer" to "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
          * The file names of the predictions are prefixed with the percentage overlap between the mask and the prediction, so examples with problems will be shown first in the directory. 
       * Check the predictions on the validation images the same way.
       * If available, check the predictions on the test images
