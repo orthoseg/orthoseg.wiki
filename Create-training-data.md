@@ -14,7 +14,7 @@ There are different strategies possible to find good examples to add to the trai
       * The file names of the predictions are prefixed with the percentage overlap between the mask and the prediction, so examples with problems will be shown first in the directory. 
    * Check the predictions on the validation images the same way.
    * If available, check the predictions on the test images
-   * Check the predictions on the "random" test images. These are especially useful to find false positives: locations that are segmented as being the "subject", but they are actually something else. Because there aren't masks available for them, these prediction file names are prefixed with the percentage of white pixels, so the ones with the biggest potential errors will be shown first.
+   * Check the predictions on the "random" test images. These are especially useful to find false positives: locations that are segmented as being the "subject", but they are actually something else. Because there aren't masks available for them, these prediction file names are prefixed with the percentage of white pixels, so the ones with the biggest potential "false-positive" errors will be shown first.
 1. If a run has been done on the entire territory, a vectorized file of the segmentation will be available. Using this, there are several options to look for new examples using it:
    * Do overlays with existing datasets that can help to find missing examples.
    * Check locations in a random way distributed on the territory to find segmentation errors.
