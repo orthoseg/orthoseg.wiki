@@ -18,6 +18,7 @@ There are different strategies possible to find good examples to add to the trai
 1. If a run has been done on the entire territory, a vectorized file of the segmentation will be available. Using this, there are several options to look for new examples using it:
    * Do overlays with existing datasets that can help to find missing examples.
    * Check locations in a random way distributed on the territory to find segmentation errors.
+   * In the vector file of the segmentation result, a column "number_points" will be available. Order this column descending to find the polygons with the most points: often these polygons with many points are bad segmentations.
 
 If you find good samples, you can add them to one of the folowing training input datasets:
 1. The "train" dataset: these are the digitizations that will actually be used to train the neural network. You need to fill out the following properties for each example:
