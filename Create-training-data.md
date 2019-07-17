@@ -4,7 +4,7 @@ Before you start digitizing examples, it is important to put a definition of the
 
 Creating training data is - in my experience - an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,... So, the following steps need to be iterated over till you are happy with the results:
 
-# Search + add samples to training input
+# Search for + add samples to training input
 
 There are different strategies possible to find good examples to add to the training input:
 1. For the initial examples, you can use an existing dataset or just zoom to random locations distributed over the territory you want to segment. 
