@@ -30,7 +30,7 @@ If you find good samples, you can add them to one of the folowing training input
 1. Optionally, you can add samples to the test dataset. They aren't used in the training process, but after the training run the segementation will be applied to them including reporting. Eg. if you have an existing dataset with examples of moderate quality or if you encounter situations you are not sure about, you can digitize them here.
 
 # Do a new training run
-Once you have add a meaningful number of extra number of examples, you can do a new training run, by running the script ``run_<segmentation_subject>.py
+Once you have add a meaningful number of (extra) examples, you can do a (new) training run, by running the script ``run_<segmentation_subject>.py
 
 This script will:
 1. Based on the shape files the train, validation and (optional) test images are generated using the WMS server provided. Corresponding masks are generated as well. If the shape files have changed since the last run, the train/validation images will be automatically regenerated.
