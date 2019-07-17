@@ -42,4 +42,6 @@ This script will:
    * random test images (<project_dir>\training\test_random")
 (<project_dir>\training\test_all_known_input...")
 
-#  If the result is already of good enough quality, you can run a prediction on the entire territory.
+#  Run segmentation on the entire territory
+If the result is already of good enough quality, you can run a prediction on the entire territory. This will result in a vector file of the segmentation.
+This can also be an efficient way of finding errors in the segmentation as explained higher.
