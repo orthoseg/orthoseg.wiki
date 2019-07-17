@@ -1,5 +1,6 @@
-First, a few technical steps need to be taken to prepare the new segmentation.
+First, a few technical steps need to be taken to prepare a new segmentation project.
 
+1. Choose a new name for the segmentation project: the "segmentation_subject". Eg. greenhouses, trees, buildings,...
 1. Make a copy of run_greenhouse.py to "run_<segmentation_subject>.py"
 1. Edit the following variables to your liking/needs:
    * base_dir: the directory you want your segmentation project(s) to be placed in
