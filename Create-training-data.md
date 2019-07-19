@@ -32,7 +32,7 @@ If you already did a training run, you can use the current predictions on the tr
 If a run has been done on the entire territory, a vectorized file of the segmentation will be available. Using this, there are several options to look for new examples using it:
 1. Do overlays with existing datasets that can help to find missing examples.
 1. Check locations in a random way distributed on the territory to find segmentation errors.
-1. In the vector file of the segmentation result, a column "number_points" will be available. Order this column descending to find the polygons with the most points: often these polygons with many points are bad segmentations.
+1. In the vector file of the segmentation result, a column "nbcoords" will be available. Order this column descending to find the polygons with the most points: often these polygons with many points are bad segmentations.
 
 ## 1.4. Add good examples found to the training dataset
 
