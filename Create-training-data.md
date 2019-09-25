@@ -14,7 +14,7 @@ For the initial examples, you can use an existing dataset or just zoom to random
 ## 1.2. Use the result of a previous training run 
 
 If you already did a training run, you can use the current predictions on the training dataset and the predictions on a sample dataset to look for ways to improve the training data:
-1. Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough or errors in setting the usebounds or burninmask columns. If errors are found, correct them in "{subject}_trainlabels.shp". Remarks:
+1. Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough or errors in setting the label_name or image_layer in the labeldata file. If errors are found, correct them in "{subject}_labeldata" file. Remarks:
    * If you open the directory with the predictions and set the view in eg. "Windows explorer" to "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
    * The file names of the predictions are formatted this way: `<prediction_quality>_<x_min>_<y_min>_<x_max>_<y_max>_<nb_pix_x>_<nb_pix_y>_<image_type>.tif`
       * <prediction_quality>: is the percentage overlap between the mask (as digitized in the training dataset) and the prediction, so examples with problems will have a small percentage overlap and will be shown first in the directory.
@@ -40,33 +40,39 @@ The way you digitize the examples in the training dataset will influence the qua
    * Digitize the examples for the training process as precise as you want the result to be.
    * If you need relatively complex interpretation yourself to deduct things from the image, the AI probably won't succeed in doing it... yet. An example of something I didn't get good results with:
       * A road that goes into a forest and comes out of it a bit further might be logic to a human that it will probably continue under the trees, but this didn't work in my quick tests.
-   * If you want detailed results, make sure you digitize the examples on the same ortho imagery you are going to train the network on.
+   * If you want detailed results, make sure you digitize the examples on the same ortho imagery you are going to train the network on. Certainly for subjects that have a certain height (eg. buildings, trees,...) a significant translation of eg. the roof can occur between different acquisitions that can influence the accuracy. 
    * With the default parameters, the training works on images of 512x512 pixels and the prediction on 1228x1228. So the AI won't be able to take into account more information than available on those images. So if you need to zoom out and look on larger area's than those, take in account the AI won't have this option.
 
-If you find good examples, you can add them to one of the following training input datasets:
-1. The "train" dataset: these are the digitizations that will actually be used to train the neural network. You need to fill out the following properties for each example:
-   * descr (text): in this column you can give an (optional) short description of the example
-   * usebounds (integer, 0 or 1): if value is 1, the location of the feature will be used later in the process to create a "train" image + mask there. More specific: 
-      * the train image generated will be 20 pixels to the left and down of the left-bottom corner of the bounding box of the feature. 
-      * train images can't/won't overlap: when looping through the features, if an image to be generated would overlap with an already generated image, it will be skipped.
-   * burninmask: (integer, 0 or 1): if value is 1, the feature is treated as a positive example for the subject and will be burned in the masks generated. If the value is 0, the location can be used (if usebounds = 1), but the geometry won't be used to burn in the mask. This way you can define "negative" examples for the training to evade false positives of the subject. Typically you won't define those in the initial set, but it will be necessary to add them when optimizing later on.
-1. The "validation" dataset: ideally, digitize +- 10% to 20% of the number of parcels in the train dataset in the validation validation. These will be used to validate that the training isn't specialising too much on the training examples. The best results are obtained if the validation samples are typical examples, don't include very difficult ones. 
-1. Optionally, you can add samples to the test dataset. They aren't used in the training process, but after the training run the segementation will be applied to them including reporting. Eg. if you have an existing dataset with examples of moderate quality or if you encounter situations you are not sure about, you can digitize them here.
+If you find good examples, you can add them to the training dataset as such:
+1. First, add the location to the {subject}_labellocations file. The locations digitized in this file will determine the exact extent of images generated for the training process. For this extent, the minx and miny of the bounding box of the polygon digitized will be used, the pixel width and pixel height as defined in the configuration files (512x512 pixels is the default) will determine the image size. Ideally you try to digitize the location as close to the size as the generated image will be, this way it is clear for which area you need to digitize the exact labeled polygons in the next step.
+You need to fill out the following properties for each location:
+   * traindata_type (text): determines how the image generated based on this location will be used in the training. Possible values: 'train', 'validation', 'test'. 
+      * locations set to 'train' will actually be used to train the AI on. 
+      * locations set to 'validation' will be used during the training to crosscheck if the AI is sufficiently learning in a general way so it will be working well on data it has never seen before instead of specialising on the specific cases in the 'train' locations. The best results are obtained if 10% to 20% of the locations are set to 'validation' and try to focus on as many different common examples as possible, but evade including difficult situations in the 'validation', only set those to 'train'. 
+      * optionally, you can set locations to 'test': they won't be used in the training process, but after the training run the segmentation will be applied to them, including reporting. Eg. if you have an existing dataset with examples of moderate quality or if you encounter situations you are not sure about, you can set them to 'test'.
+   * description (text): optional: a description of the label location
+   * image_layer (text): optional: if you want to overrule the default image layer used for this label location, you can put the image layer you want to be used here.
+Remark:
+   * train images can't/won't overlap: when looping through the locations digitized, if an image location overlaps with an already generated image, it will be skipped.
+1. If you are adding a 'false positive', so a location where the segmentation thinks the subject is present on this location, but it isn't, you are already ready and can look for another example.
+1. If you are adding a 'false negative', or any new example, now you need to digitize the actual subject in the {subject}_labeldata file. It is important to digitize all samples of the subject in the location area added in the previous step, as any surface that isn't digitized will be treated (and trained) as a 'false positive'. 
+The following properties need to be filled out:
+   * label_name (text): the content of the label data digitized. The label names you can use are defined in the subjects configuration file. If it is different than the ones specified there, it will be ignored.
+   * description (text): optional: a description of the feature digitized.
 
 # 2. Do a new training run
 Once you have add a meaningful number of (extra) examples, you can do a (new) training run. The number of added examples that is meaningful will depend on the case, but could be any number between 10 and 50 (or more of course).
 
-You start a training run by running the script ``run_<segmentation_subject>.py
+You start a training run by running the script ``run_{segment_subject}.py
 
 This script will:
-1. Based on the shape files the train, validation and (optional) test images are generated using the WMS server provided. Corresponding masks are generated as well. If the shape files have changed since the last run, the train/validation images will be automatically regenerated.
+1. If the input label files have changed since the last run, the train, validation and (optional) test images are generated using the image layer (-> WMS server) provided. Corresponding masks are generated as well. 
 1. Then it will start learning the neural network... till it stops to improve.
 1. Next, the best network trained will be used to run a prediction on the following directories:
-   * the train images (<project_dir>\training\train_...")
-   * the validation images (<project_dir>\training\validation_...")
-   * the test images based on the test labels shapefile (<project_dir>\training\test")
-   * random test images (<project_dir>\training\test_random")
-(<project_dir>\training\test_all_known_input...")
+   * the train images ({project_dir}/training/{train_version}/train")
+   * the validation images ({project_dir}/training/{train_version}/validation")
+   * the test images (<project_dir>/training/{train_version}/test")
+   * random test images, if/as defined in the configuration
 
 #  3. Run segmentation on the entire territory
 If the result is already of good enough quality, you can run a prediction on the entire territory. This will result in a vector file of the segmentation.
