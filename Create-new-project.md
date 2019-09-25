@@ -1,5 +1,3 @@
-This repository contains some scripts that should make it easy to train a neural network to segment certain features on orthophotos.
+Each subject you want to segment has its own training data and configuration.
 
-This is a step by step guide on how to do this using these scripts to segment a specific subject.
-
-Remark: this is under construction!!!
+This is a step by step guide on how to setup a new project to segment a new subject.
