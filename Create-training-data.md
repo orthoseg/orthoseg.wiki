@@ -71,7 +71,7 @@ This script will:
 1. Next, the best network trained will be used to run a prediction on the following directories:
    * the train images ({project_dir}/training/{train_version}/train")
    * the validation images ({project_dir}/training/{train_version}/validation")
-   * the test images (<project_dir>/training/{train_version}/test")
+   * the test images ({project_dir}/training/{train_version}/test")
    * random test images, if/as defined in the configuration
 
 #  3. Run segmentation on the entire territory
