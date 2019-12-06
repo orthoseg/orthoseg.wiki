@@ -1,5 +1,6 @@
 [Home](https://github.com/theroggy/orthoseg/wiki)
 * [General setup](https://github.com/theroggy/orthoseg/wiki/General-setup)
+  1. [Installation](https://github.com/theroggy/orthoseg/wiki/Installation)
 * [Create new project](https://github.com/theroggy/orthoseg/wiki/Create-new-project)
   1. [Technical preparation](https://github.com/theroggy/orthoseg/wiki/Technical-preparation)
   1. [Create training data](https://github.com/theroggy/orthoseg/wiki/Create-training-data)
