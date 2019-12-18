@@ -11,5 +11,3 @@ conda create --name orthoseg python=3.6 keras-gpu tensorflow-gpu pillow rasterio
 conda activate orthoseg
 pip install segmentation-models   # No conda package available
 ```
-
-Remark: at time of writing, keras doesn't support 3.7 yet.
