@@ -7,7 +7,7 @@ If you need some more installation instructions, have a look here: [Anaconda ins
 Once you have anaconda installed, you can open an anaconda terminal window, create a new conda environment + install needed dependencies like this:
 
 ```
-conda create --name orthoseg python=3.6 keras-gpu tensorflow-gpu pillow rasterio geopandas owslib
+conda create --name orthoseg tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
 pip install segmentation-models   # No conda package available
 ```
