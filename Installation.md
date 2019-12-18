@@ -1,5 +1,5 @@
 # Anaconda
-As the scripts are written in Python, you need to use a package manager to be able to install the packages the scripts depend on. The rest of the installation manual assumes you use anaconda and python 3.6+. The installer for anaconda can be found here: [Anaconda download](https://www.anaconda.com/download/).
+As the scripts are written in Python, it is a good idea to use a package manager to install the packages the scripts depend on. The rest of the installation manual assumes you use anaconda and python 3.6+. The installer for anaconda can be found here: [Anaconda download](https://www.anaconda.com/download/).
 
 If you need some more installation instructions, have a look here: [Anaconda installation](https://conda.io/docs/user-guide/install/index.html)
 
