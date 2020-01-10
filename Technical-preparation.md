@@ -28,4 +28,5 @@ First, a few technical steps need to be taken to prepare a new segmentation proj
    1. Create a new geopackage file for the label locations. In this file the locations you want to generate images for to use during the training need to be digitized. Mind: the images that will be generated for the training will use the minx and miny of the bounding box of the location digitized, and have the pixel width and pixel height as defined in the configuration files (general.ini or {segment_subject}.ini). File name to use: "{subject}_labellocations.gpkg", layer name: {subject}_labellocations. The layer needs to have the following columns:
       * traindata_type (text): determines how the image generated based on this location will be used in the training. Possible values: 'train', 'validation', 'test'
       * description (text): optional: a description of the label location
-      * image_layer (text): optional: if you want to overrule the default image layer used for this label location, you can put the image layer you want to be used here.
+
+If you want to create labels for training based on multiple image layers, you should make a seperate geopackage file per image layer. In the [train] section
