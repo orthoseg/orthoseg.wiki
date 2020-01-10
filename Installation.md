@@ -26,7 +26,4 @@ pip install segmentation-models   # No conda package available
 ```
 
 # Run an example
-The repository also contains a sample project, a segmentation of "sealed surfaces": buildings, roads,...
-
-## Train/download the segmentation neural network
-Either 
+Work in progress...
