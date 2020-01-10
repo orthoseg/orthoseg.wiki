@@ -1,4 +1,4 @@
-### Anaconda
+### Conda
 
 As the scripts are written in Python, you need to use a package manager to be 
 able to install the packages the scripts depend on. The rest of the installation 
