@@ -5,6 +5,6 @@ The same technique can also be used on orthophotos: images in the viewpoint as a
 
 The platform the photos were captured on (airplane, satellite, drone,...) obviously doesn't matter, but at the moment only 3 (possibly 4) bands/channels are supported.
 
-Especially if the images are accessible by a standard [WMS server](https://en.wikipedia.org/wiki/Web_Map_Service), you'll be up-and-running very quickly.
+Especially if the images you want to process are accessible by a standard [WMS server](https://en.wikipedia.org/wiki/Web_Map_Service), you'll be up-and-running very quickly.
 
 OrthoSeg uses deep neural networks, so access to a decent GPU is VERY recommended, otherwise you'll need to be (very) patient.
