@@ -24,6 +24,3 @@ conda create --name orthoseg tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
 pip install segmentation-models   # No conda package available
 ```
-
-# Run an example
-Work in progress...
