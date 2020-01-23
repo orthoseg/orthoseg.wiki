@@ -1,6 +1,7 @@
 Welcome to the OrthoSeg wiki!
 
-As the name implies, the purpose of the project is to help you to apply [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) on [orthophotos](https://en.wikipedia.org/wiki/Orthophoto). Image segmentation is quite a popular computer vision topic, eg. for use in self driving cars. But, the same technique can be used on orthophotos - images in the viewpoint as available in eg. google maps.
+As the name implies, the purpose of the project is to help you to apply [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) on [orthophotos](https://en.wikipedia.org/wiki/Orthophoto). Image segmentation is quite a popular computer vision topic, eg. for use in self driving cars. 
+The same technique can also be used on orthophotos: images in the viewpoint as available in eg. google maps.
 
 The platform the photos were captured on (airplane, satellite, drone,...) obviously doesn't matter, but at the moment only 3 (possibly 4) bands/channels are supported.
 
