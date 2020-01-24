@@ -16,7 +16,7 @@ dependencies it was tested on.
 This is possible using the orthoseg.yml file in the project as explained here: 
 [Create environment from yml file](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file)
 
-You can also install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors. These commands will install the latest version of the dependencies of orthoseg:
+You can also install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors. The following commands will install the latest version of the dependencies of orthoseg:
 ```
 conda create --name orthoseg tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
