@@ -24,4 +24,4 @@ pip install segmentation-models   # No conda package available
 ```
 
 ### Download/clone OrthoSeg
-OrthoSeg is (at the moment) not packaged as a conda or pypi package. So you need to download or clone it yourself.
+OrthoSeg is (at the moment) not packaged as a conda or pypi package. So you need to download or clone it yourself from this repository.
