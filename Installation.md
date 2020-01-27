@@ -6,7 +6,7 @@ The installer for miniconda can be found here: https://docs.conda.io/en/latest/m
 If you need some more installation instructions, have a look here:
 https://conda.io/docs/user-guide/install/index.html
 
-### Dependent packages
+### Install dependent packages
 
 Once you have conda installed, you can open a conda terminal window and create 
 a new environment with the needed dependencies. 
@@ -22,3 +22,6 @@ conda create --name orthoseg tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
 pip install segmentation-models   # No conda package available
 ```
+
+### Download/clone OrthoSeg
+OrthoSeg is (at the moment) not packaged as a conda or pypi package. So you need to download or clone it yourself.
