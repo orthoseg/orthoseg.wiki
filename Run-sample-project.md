@@ -1,0 +1,14 @@
+Once the installation is completed, you can run the sample project included. The project is is both an easy way to get started and can also be used as a template to start your own segmentation project. 
+
+It contains:
+* a training dataset that can be used to train a network to detect football fields
+* a sample of the basic configuration for a typical project
+* a sample of the default directory structure used by orthoseg
+
+Remark: the training data is as small as possible to give some results, but is not at all meant to offer a high quality detection.
+
+Running the project is quite easy. If the installation was succesfull, the only thing you need to do is 
+1. start a conda command prompt
+2. activate the orthoseg environment: `conda activate orthoseg`
+3. navigate to the folder where you downloaded the orthoseg project to: `cd <orthoseg_direcory` 
+4. run orthoseg: `python bin/taskrunner.py`
