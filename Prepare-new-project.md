@@ -1,6 +1,6 @@
 A few slightly technical steps need to be taken to prepare a new segmentation project.
 
-1. Choose a new name for the segmentation project {segment_subject}: par example 'greenhouses', 'trees', 'buildings',...
+1. Choose a new name for the segmentation project: par example 'greenhouses', 'trees', 'buildings',... In the rest of the manual will be refered to {segment_subject} for the project name.
 1. Make a copy of the "project_template" project directory and rename it to {segment_subject}. Then rename the project file
 "projects/{segment_subject}/projectfile.ini" to "projects/{segment_subject}/{segment_subject}.ini". Now you can edit the project file following variables to your needs:
    * in section [general]
