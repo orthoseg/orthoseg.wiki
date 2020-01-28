@@ -10,7 +10,7 @@ A few slightly technical steps need to be taken to prepare a new segmentation pr
       * image_layer: the default image layer to generate images from for the training. Remark: you can overrule this default layer per location in the training data
    * in section [predict]: 
       * image_layer: the image layer you want to run predictions on with this config
-Remark: you project will now use all default setting from {install_dir/orthoseg/helpers/project_defaults.ini}, except for the parameters that are defined in the project file. If you want to overrule any other settings for this project, you can just add them (both the section and the parameter!) in the project file. 
+   * Remark: you project will now use all default setting from {install_dir/orthoseg/helpers/project_defaults.ini}, except for the parameters that are defined in the project file. If you want to overrule any other settings for this project, you can just add them (both the section and the parameter!) in the project file. 
 1. If the image layer needed for training/predicting isn't configured yet, configure it in projects/_config/image_layers.ini. Per layer you need to fill out the following properties:
    * wms_server_url: the wms server url
    * wms_layernames: the wms layer name to use to get the images
