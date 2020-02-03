@@ -14,3 +14,5 @@ Running the project is quite easy. If the installation was succesfull, the only 
    `cd <orthoseg_direcory>` 
 4. run orthoseg: 
    `python orthoseg/bin/taskrunner.py`
+
+Now the "orthoseg taskrunner" will start running the tasks as configured in [projects/tasks.csv](https://github.com/theroggy/orthoseg/blob/master/projects/tasks.csv)
