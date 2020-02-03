@@ -1,4 +1,4 @@
-Once the installation is completed, you can run the sample project included. The project is is both an easy way to get started and can also be used as a template to start your own segmentation project. 
+Once the installation is completed, you can run the sample project included. The project is an easy way to get started and should give a good idea on how you can start your own segmentation project. 
 
 It contains:
 * a training dataset that can be used to train a network to detect football fields
