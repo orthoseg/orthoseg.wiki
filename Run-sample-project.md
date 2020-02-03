@@ -10,5 +10,7 @@ Remark: the training data is as small as possible to give some results, but is n
 Running the project is quite easy. If the installation was succesfull, the only thing you need to do is 
 1. start a conda command prompt
 2. activate the orthoseg environment: `conda activate orthoseg`
-3. navigate to the folder where you downloaded the orthoseg project to: `cd <orthoseg_direcory` 
-4. run orthoseg: `python bin/taskrunner.py`
+3. navigate to the folder where you downloaded the orthoseg project to: 
+   `cd <orthoseg_direcory>` 
+4. run orthoseg: 
+   `python orthoseg/bin/taskrunner.py`
