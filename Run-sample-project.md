@@ -12,7 +12,7 @@ Running the project is quite easy. If the installation was succesfull, the only 
 2. activate the orthoseg environment: `conda activate orthoseg`
 3. navigate to the folder where you downloaded the orthoseg project to: 
    `cd <orthoseg_direcory>` 
-4. run orthoseg: 
+4. run the orthoseg "taskrunner": 
    `python orthoseg/bin/taskrunner.py`
 
 Now the "orthoseg taskrunner" will start running the tasks as configured in [projects/tasks.csv](https://github.com/theroggy/orthoseg/blob/master/projects/tasks.csv). By default these are:
