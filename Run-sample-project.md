@@ -17,6 +17,6 @@ Running the project is quite easy. If the installation was succesfull, the only 
 
 Now the "orthoseg taskrunner" will start running the tasks as configured in [projects/tasks.csv](https://github.com/theroggy/orthoseg/blob/master/projects/tasks.csv). By default these are:
 1. action load_images for footballfields.ini: this action fills the image cache of the layer you want to use to find the subject in, in this example footballfields.
-1. action train for footballfields.ini: this action will train a neural network using all default settings and using the training data in the directory /projects/footballfields/labels
+1. action train for footballfields.ini: this action will train a neural network using all default settings and using the training data in the directory [projects/footballfields/labels](https://github.com/theroggy/orthoseg/tree/master/projects/footballfields/labels)
 1. action predict for footballfields.ini: this action will perform a prediction (= segementation) on all images downloaded in step 1.
-1. action postprocess for footballfields.ini: this action will postprocess the predictions as some vector files. The results will be put in /projects/footballfields/result_vector/
+1. action postprocess for footballfields.ini: this action will postprocess the predictions as some vector files. The results will be put in projects/footballfields/result_vector
