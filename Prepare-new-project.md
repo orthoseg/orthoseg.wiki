@@ -23,9 +23,9 @@ segment_subject = {segment_subject}
 # Prepare training data files
 The labels folder in the new project folder contains two .gpkg files where training examples can be added to as explained in the following page of this manual. The file name of the .gpkg should end on the image layer code of the image layer the training examples correspond to (eg. BEFL-2019). If you want to create training examples on multiple image layers, you should make a seperate pair of .gpkg files per image layer.
 
-# Prepare QGIS project
-Start QGIS, and create a new project. Add the .gpkg files from the labels directory and add the layers you want to digitize the training examples on (eg. BEFL-2019). 
+# Prepare GIS project
+Start your prefered GIS application (eg. QGIS), and create a new project. Add the .gpkg files from the labels directory and add the layers you want to digitize the training examples on (eg. BEFL-2019). 
 It is practical to create a layer group per image layer you want to train data on with:
    * the 2 corresponding .gpkg files
    * the image layer (eg. BEFL-2019)
-Save the QGIS project to the project directory.
+Save the project to the project directory.
