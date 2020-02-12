@@ -3,13 +3,14 @@ A few steps need to be taken to prepare a new segmentation project.
 # Project name
 Choose a new name for the segmentation project: par example 'greenhouses', 'trees', 'buildings',... In the rest of the manual the project name will be refered to with {segment_subject}.
 
-# Configure image layer(s)
-If the image layers you want to train/predict on aren't configured yet, configure them in [projects/imagelayers.ini](https://github.com/theroggy/orthoseg/blob/master/projects/imagelayers.ini), the same way as the default layers provided.
-
-# Prepare project directory + settings
+# Prepare project directory
 Make a copy of the "project_template" project directory and rename it to {segment_subject}. 
 
-Then rename the project file in the new project directory from "projectfile.ini" to "{segment_subject}.ini". In the file you should change the following variable:
+> If you want to, you can create a new main projects directory
+> The default/sample projects directory is in the orthoseg installation directory, which is possibly not the most suitable place depending on the situation. You can create a new main projects dir anywhere you like by creating a new directory and copying imagelayers.ini, project_defaults_overrule.ini and tasks.csv from the default/sample projects directory to the new directory.
+
+# Prepare project settings
+Rename the project file in the new project directory from "projectfile.ini" to "{segment_subject}.ini". In the file you should change the following variable:
 ```
 [general]
 segment_subject = {segment_subject}
@@ -19,6 +20,9 @@ segment_subject = {segment_subject}
 > * All existing settings get a default value in the following file: [install_dir/orthoseg/project_defaults.ini](https://github.com/theroggy/orthoseg/blob/master/orthoseg/project_defaults.ini)
 > * You can overrule any of these default settings for all projects in your project directory in the file project [install_dir/projects/project_defaults_overrule.ini](https://github.com/theroggy/orthoseg/blob/master/projects/project_defaults_overrule.ini)
 > * Finally, you can overrule any parameters in the project-specific config file: [install_dir/projects/{segment_subject}/{segment_subject}.ini](https://github.com/theroggy/orthoseg/blob/master/project_template/projectfile.ini) 
+
+# Configure image layer(s)
+If the image layers you want to train/predict on aren't configured yet, configure them in [projects/imagelayers.ini](https://github.com/theroggy/orthoseg/blob/master/projects/imagelayers.ini), the same way as the default layers provided.
 
 # Prepare training data files
 The labels folder in the new project folder contains two .gpkg files where training examples can be added to as explained in the following page of this manual. The file name of the .gpkg should end on the image layer code of the image layer the training examples correspond to (eg. BEFL-2019). If you want to create training examples on multiple image layers, you should make a seperate pair of .gpkg files per image layer.
