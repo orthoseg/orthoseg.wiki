@@ -2,15 +2,12 @@ A few slightly technical steps need to be taken to prepare a new segmentation pr
 
 1. Choose a new name for the segmentation project: par example 'greenhouses', 'trees', 'buildings',... In the rest of the manual will be refered to {segment_subject} for the project name.
 1. Make a copy of the "project_template" project directory and rename it to {segment_subject}. Then rename the project file
-"projects/{segment_subject}/projectfile.ini" to "projects/{segment_subject}/{segment_subject}.ini". Now you can edit the following variables in the project file to your needs:
-   * in section [general]
-      * segment_subject: the subject name choosen
-      * label_names_to_use: the label names in the label data that will actually be used for the training. Features in the training data that have a label_name that isn't in this list will be ignored. Remark: at the moment, orthoseg only supports segmentation of one class per project/subject. So alle label names listed here will be treated as the same segmentation class in the training and output.
-   * in section [train]
-      * image_layer: the default image layer to generate images from for the training. Remark: you can overrule this default layer per location in the training data
-   * in section [predict]: 
-      * image_layer: the image layer you want to run predictions on with this config
-   * Remark: you project will now use all default setting from {install_dir/orthoseg/helpers/project_defaults.ini}, except for the parameters that are defined in the project file. If you want to overrule any other settings for this project, you can just add them (both the section and the parameter!) in the project file. 
+"projects/{segment_subject}/projectfile.ini" to "projects/{segment_subject}/{segment_subject}.ini". In the {segment_subject}.ini file you should change the following variable:
+   * [general].segment_subject: change MUST_OVERRIDE to {segment_subject}
+The settings used by your project will be as follows:
+   1. All existing settings get a default value in the following file: [install_dir/orthoseg/project_defaults.ini](https://github.com/theroggy/orthoseg/blob/master/orthoseg/project_defaults.ini)
+   1. You can overrule any of these default settings for all projects in you project directory in the file project [install_dir/projects/project_defaults_overrule.ini](https://github.com/theroggy/orthoseg/blob/master/projects/project_defaults_overrule.ini)
+   1. Finally, you can overrule any parameters in the project-specific config file: [install_dir/projects/{segment_subject}/{segment_subject}.ini](https://github.com/theroggy/orthoseg/blob/master/project_template/projectfile.ini) 
 1. If the image layer needed for training/predicting isn't configured yet, configure it in projects/_config/image_layers.ini. Per layer you need to fill out the following properties:
    * wms_server_url: the wms server url
    * wms_layernames: the wms layer name to use to get the images
