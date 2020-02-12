@@ -1,4 +1,4 @@
-A few slightly technical steps need to be taken to prepare a new segmentation project.
+A few steps need to be taken to prepare a new segmentation project.
 
 # Project name
 Choose a new name for the segmentation project: par example 'greenhouses', 'trees', 'buildings',... In the rest of the manual the project name will be refered to with {segment_subject}.
