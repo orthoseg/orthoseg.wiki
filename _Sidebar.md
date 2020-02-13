@@ -3,6 +3,8 @@
 * [Run sample project](https://github.com/theroggy/orthoseg/wiki/Run-sample-project)
 * [Prepare new project](https://github.com/theroggy/orthoseg/wiki/Prepare-new-project)
 * [Create training data](https://github.com/theroggy/orthoseg/wiki/Create-training-data)
+* [Run training session](https://github.com/theroggy/orthoseg/wiki/Run-training-session)
+* [Run prediction](https://github.com/theroggy/orthoseg/wiki/Run-prediction)
 * Technical info
   * [Neural network comparison](https://github.com/theroggy/orthoseg/wiki/Neural-network-comparison)
     * [Unet](https://github.com/theroggy/orthoseg/wiki/unet)
