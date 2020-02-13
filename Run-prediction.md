@@ -1,0 +1,2 @@
+If the result is already of good enough quality, you can run a prediction on the entire territory. This will result in a vector file of the segmentation.
+This can also be an efficient way of finding errors in the segmentation as explained higher.
