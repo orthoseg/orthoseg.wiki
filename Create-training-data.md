@@ -3,7 +3,7 @@ You can use any GIS tool you want to create the training data, as long as it can
 
 Before you start digitizing examples, it is important to put a definition of the subject you want to segment on paper, with a clear scope of things you want to include or want to exclude. While you are busy creating your training dataset this might still evolve based on examples you encounter and didn't think of at this stage, but as it is important that the training dataset is consequent, make sure the definition is/stays clear.
 
-Creating training data is - in my experience - an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,... This way you can minimize the number of training samples you need to digitize/train on which can save a lot of time.
+Creating training data is -in my experience- an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,... This way you can minimize the number of training samples you need to digitize/train on which can save a lot of time.
 So, the following steps need to be iterated over till you are happy with the results:
 
 # Search for good examples and add them to the training input
@@ -61,3 +61,7 @@ Remark:
 The following properties need to be filled out:
    * label_name (text): the content of the label data digitized. The label names you can use are defined in the subjects configuration file. If it is different than the ones specified there, it will be ignored.
    * description (text): optional: a description of the feature digitized.
+
+# Run training + (optionally) a (full) prediction
+* Instruction to run a training session: [Link](https://github.com/theroggy/orthoseg/wiki/Run-training-session)
+* Instruction to run a full prediction: [Link](https://github.com/theroggy/orthoseg/wiki/Run-prediction)
