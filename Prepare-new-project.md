@@ -36,7 +36,7 @@ If the image layers you want to train/predict on aren't configured yet, configur
 The labels folder in the new project folder contains two .gpkg files where training examples can be added to as explained in the following page of this manual. The file name of the .gpkg should end on the image layer code of the image layer the training examples correspond to (eg. BEFL-2019). If you want to create training examples on multiple image layers, you should make a seperate pair of .gpkg files per image layer.
 
 # 7. Add project to tasks.csv file
-The tasks.csv file contains a list of the orthseg tasks you want to be able to run. Copy the tasks from the footballfields sample project and change the path to the projectsettings file. How to run tasks will be explained later on.
+The tasks.csv file contains a list of the orthseg tasks you want to be able to run. Copy the tasks from the footballfields sample project and change the path to the projectsettings file. How to run tasks will be explained in [Run train, predict,... session](https://github.com/theroggy/orthoseg/wiki/Run-train,-predict,...-session).
 
 # 8. Prepare GIS project
 Start your prefered GIS application (eg. QGIS), and create a new project. Add the .gpkg files from the labels directory and add the layers you want to digitize the training examples on (eg. BEFL-2019). 
