@@ -7,7 +7,7 @@ You start any run by configuring the tasks you want to run in the tasks.csv file
 * **config**: path to the config file to use for this task. If it is a relative path, it is treated as relative to the location of the tasks.csv file.
 * **action**: the action to run. The following actions are supported:
   * **load_images**: preload the images from prediction image layer (can be specified using the predict.image_layer parameter) to the image dir (parameter dirs.base_image_dir). The predict action will segment all (and only) images that are preloaded this way.
-  * **load_images_sample**: preload a sample of the images from the prediction image layer (can be configured with parameter predict.image_layer) to the image dir (parameter dirs.base_image_dir). The train action will, after training the neural network, segment all images that are preloaded this way so you can evaluate the performance of the segmentation on this sample set.
+  * **load_images_sample**: preload a sample of the images from the prediction image layer (parameter predict.image_layer) to the image dir (parameter dirs.base_image_dir). The train action will, after training the neural network, segment all images that are preloaded this way so you can evaluate the performance of the segmentation on this sample set.
   * **train**: 
     * If the input label files have changed since the last run, the next traindata_id is determined (= last traindata_id + 1) and the train, validation and (optional) test images are generated using the image layer (-> WMS server) provided for the label file. Corresponding masks are generated as well. 
     * Then it will start learning the neural network... till the accuracy stops improving.
