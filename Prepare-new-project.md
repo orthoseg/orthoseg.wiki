@@ -6,9 +6,9 @@ Choose a new name for the segmentation project: par example 'greenhouses', 'tree
 # 2. Prepare projects directory 
 The directory where you put all your orthoseg projects will be referred to by {projects_dir} in the rest of the documentation.
 
-If you didn't do this yet, it is (very) recommended to create your own OrthoSeg projects directory. The easiest way to create your own project directory is by starting from a copy of the sample_projects directory to the location you want + rename it to your wish. This way you projects directory immediately contains the required tasks.csv, imagelayers.ini and project_defaults_overrule.ini files.
+If you didn't do this yet, it is (very) recommended to create your own OrthoSeg projects directory. The easiest way to create your own project directory is by starting from a copy of the [sample_projects](https://github.com/theroggy/orthoseg/tree/master/sample_projects) directory to the location you want + rename it to your wish. This way you projects directory immediately contains the required tasks.csv, imagelayers.ini and project_defaults_overrule.ini files.
 
-Eg. ~/orthoseg/projects on linux, or c:/users/<username>/projects on windows could be suitable candits as {projects_dir}.
+Eg. ~/orthoseg/projects on linux, or c:/users/{username}/projects on windows could be suitable candits as {projects_dir}.
 
 # 3. Prepare project directory
 For your new segementation project, make a copy of the "sample_projects/project_template" project directory to {projects_dir} and rename it to {segment_subject}.
