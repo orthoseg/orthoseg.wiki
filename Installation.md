@@ -11,7 +11,7 @@ https://conda.io/docs/user-guide/install/index.html
 Once you have conda installed, you can open a conda terminal window and create 
 a new environment with the needed dependencies. 
 
-The latest version of OrthSeg should run if you use the same versions of the 
+The latest version of orthoseg should run if you use the same versions of the 
 dependencies it was tested on. 
 This is possible using the orthoseg.yml file in the project as explained here: 
 [Create environment from yml file](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file)
@@ -23,5 +23,5 @@ conda activate orthoseg
 pip install segmentation-models   # No conda package available
 ```
 
-### Download/clone OrthoSeg
-OrthoSeg is (at the moment) not packaged as a conda or pypi package. So you need to download or clone it yourself from this repository.
+### Download/clone orthoseg
+orthoseg is (at the moment) not packaged as a conda or pypi package. So you need to download or clone it yourself from this repository.
