@@ -3,14 +3,18 @@ A few technical steps need to be taken to prepare a new segmentation project.
 # Project name
 Choose a new name for the segmentation project: par example 'greenhouses', 'trees', 'buildings',... In the rest of the manual the project name will be refered to with {segment_subject}.
 
-# Prepare project directory
-Make a copy of the "project_template" project directory and rename it to {segment_subject}. 
+# Prepare projects directory 
+The directory where you put all your orthoseg projects will be referred to by {projects_dir} in the rest of the documentation.
 
-> If you want to, you can create a new main projects directory
-> The default/sample projects directory is in the orthoseg installation directory, which is possibly not the most suitable place depending on the situation. You can create a new main projects dir anywhere you like by creating a new directory and copying imagelayers.ini, project_defaults_overrule.ini and tasks.csv from the default/sample projects directory to the new directory.
+If you didn't do this yet, it is (very) recommended to create your own OrthoSeg projects directory. The easiest way to create your own project directory is by starting from a copy of the sample_projects directory to the location you want + rename it to your wish. This way you projects directory immediately contains the required tasks.csv and project_defaults_overrule.ini files.
+
+Eg. ~/orthoseg/projects on linux, or c:/users/<username>/projects on windows could be suitable candits as {projects_dir}.
+
+# Prepare project directory
+For your new segementation project, make a copy of the "sample_projects/project_template" project directory to {projects_dir} and rename it to {segment_subject}.
 
 # Prepare project settings
-Rename the project file in the new project directory from "projectfile.ini" to "{segment_subject}.ini". In the file you should change the following variable:
+Rename the project file in the new project directory from "projectfile.ini" to "{segment_subject}.ini". In the file you should at least change the following parameter:
 ```
 [general]
 segment_subject = {segment_subject}
