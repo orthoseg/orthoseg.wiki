@@ -16,10 +16,13 @@ Rename the project file in the new project directory from "projectfile.ini" to "
 segment_subject = {segment_subject}
 ```
 
-> **The settings used by your project will be as follows:**
-> * All existing settings and their **default values** can be found in the following file: [orthoseg_install_dir/orthoseg/project_defaults.ini](https://github.com/theroggy/orthoseg/blob/master/orthoseg/project_defaults.ini). It is highly recommended not to change anything in this file, as it will be overwritten when installing a new version of OrthoSeg anyway. But if you want to overrule any setting, this is the perfect spot to find all existing settings + to copy/paste the settings to one of the next files and change the value to overrule it for your project(s).
-> * If you want to **overrule ** parameters for all the projects in your project directory, add the parameters to the project_defaults_overrule.ini file in your projects directory, eg: [{projects_dir}/project_defaults_overrule.ini](https://github.com/theroggy/orthoseg/blob/master/projects/project_defaults_overrule.ini)
-> * If you want to **overrule ** parameters for a specific project, you can do so in the project-specific config file: [{projects_dir}/{segment_subject}/{segment_subject}.ini](https://github.com/theroggy/orthoseg/blob/master/project_template/projectfile.ini) 
+> **How to configure you project?**
+
+> OrthoSeg uses the good old .ini file format for its configuration, with "ExtendedInterpolation". General information  about this file format can be found here: [ConfigParser-ExtendeInterpolation](https://docs.python.org/3.3/library/configparser.html#interpolation-of-values)
+> The configuration can be found + modified in the following files: 
+> 1. All existing sections and parameters + their **default values** can be found in the following file: [orthoseg_install_dir/orthoseg/project_defaults.ini](https://github.com/theroggy/orthoseg/blob/master/orthoseg/project_defaults.ini). It is highly recommended not to change anything in this file, as it will be overwritten when installing a new version of OrthoSeg anyway. But if you want to overrule any setting, this is the perfect spot to find all existing sections + parameters and copy/paste the section + parameter to one of the next files and change the value to overrule it for your project(s).
+> 1. If you want to **overrule** a parameter for all the projects in your project directory, add the section + parameter to the project_defaults_overrule.ini file in your projects directory, eg: [{projects_dir}/project_defaults_overrule.ini](https://github.com/theroggy/orthoseg/blob/master/projects/project_defaults_overrule.ini)
+> 1. If you want to **overrule** parameters for a specific project, you can do so in the project-specific config file: eg. [{projects_dir}/{segment_subject}/{segment_subject}.ini](https://github.com/theroggy/orthoseg/blob/master/project_template/projectfile.ini) 
 
 # Configure image layer(s)
 If the image layers you want to train/predict on aren't configured yet, configure them in [projects/imagelayers.ini](https://github.com/theroggy/orthoseg/blob/master/projects/imagelayers.ini), the same way as the default layers provided.
