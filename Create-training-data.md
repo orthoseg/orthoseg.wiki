@@ -63,5 +63,4 @@ The following properties need to be filled out:
    * description (text): optional: a description of the feature digitized.
 
 # Run training + (optionally) a (full) prediction
-* Instruction to run a training session: [Link](https://github.com/theroggy/orthoseg/wiki/Run-training-session)
-* Instruction to run a full prediction: [Link](https://github.com/theroggy/orthoseg/wiki/Run-prediction)
+* Instruction to run a train, predict,... session: [Link](https://github.com/theroggy/orthoseg/wiki/Run-train,-predict,...-session)
