@@ -1,4 +1,4 @@
-Welcome to the OrthoSeg wiki!
+Welcome to the orthoseg wiki!
 
 As the name implies, the purpose of the project is to help you to apply [image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) on [orthophotos](https://en.wikipedia.org/wiki/Orthophoto). Image segmentation is quite a popular computer vision topic, eg. for use in self driving cars. 
 The same technique can also be used on orthophotos: images in the viewpoint as available in eg. google maps.
@@ -7,4 +7,4 @@ The platform the photos were captured on (airplane, satellite, drone,...) obviou
 
 Especially if the images you want to process are accessible by a standard [WMS server](https://en.wikipedia.org/wiki/Web_Map_Service), you'll be up-and-running very quickly.
 
-OrthoSeg uses deep neural networks, so access to a decent GPU is VERY recommended, otherwise you'll need to be (very) patient.
+orthoseg uses deep neural networks, so access to a decent GPU is VERY recommended, otherwise you'll need to be (very) patient.
