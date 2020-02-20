@@ -26,3 +26,5 @@ Now the tasks are configured, run the following script to execute all active tas
 
 `orthoseg.py -t {filepath_of_tasks_file}`
 
+> **Remark:**
+> Because tasks often take quite a while, OrthoSeg maximally tries to resume work that was started but was not finished yet. Eg. when predicting a large area, OrthoSeg will save the prediction per image, so if the prediction process is stopped for any reason and restarted, it will continue where it stopped.
