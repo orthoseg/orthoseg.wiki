@@ -7,4 +7,4 @@ The platform the photos were captured on (airplane, satellite, drone,...) obviou
 
 Especially if the images you want to process are accessible by a standard [WMS server](https://en.wikipedia.org/wiki/Web_Map_Service), you'll be up-and-running very quickly.
 
-orthoseg uses deep neural networks, so access to a decent GPU is VERY recommended, otherwise you'll need to be (very) patient, or it might not work at all.
+Orthoseg uses deep neural networks, so access to a decent GPU is VERY recommended, otherwise you'll need to be (very) patient, or it might not work at all.
