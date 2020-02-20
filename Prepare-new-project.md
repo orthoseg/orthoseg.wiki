@@ -43,4 +43,5 @@ Start your prefered GIS application (eg. QGIS), and create a new project. Add th
 It is practical to create a layer group per image layer you want to train data on with:
    * the 2 corresponding .gpkg files
    * the image layer (eg. BEFL-2019)
+
 Save the project to the project directory.
