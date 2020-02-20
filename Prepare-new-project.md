@@ -30,7 +30,7 @@ segment_subject = {segment_subject}
 > 1. If you want to **overrule** parameters for a specific project, you can do so in the project-specific config file: eg. [{projects_dir}/{segment_subject}/{segment_subject}.ini](https://github.com/theroggy/orthoseg/blob/master/sample_projects/project_template/projectfile.ini) 
 
 # 5. Configure image layer(s)
-If the image layers you want to train/predict on aren't configured yet, configure them in [projects/imagelayers.ini](https://github.com/theroggy/orthoseg/blob/master/sample_projects/imagelayers.ini), the same way as the default layers provided.
+If the image layers you want to train/predict on aren't configured yet, configure them in [{projects_dir}/imagelayers.ini](https://github.com/theroggy/orthoseg/blob/master/sample_projects/imagelayers.ini), the same way as the default layers provided.
 
 # 6. Prepare training data files
 The labels folder in the new project folder contains two .gpkg files where training examples can be added to as explained in the following page of this manual. The file name of the .gpkg should end on the image layer code of the image layer the training examples correspond to (eg. BEFL-2019). If you want to create training examples on multiple image layers, you should make a seperate pair of .gpkg files per image layer.
