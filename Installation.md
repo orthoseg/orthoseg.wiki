@@ -4,7 +4,7 @@ As the scripts are written in Python, a package manager is needed to install the
 The installer for miniconda can be found here: https://docs.conda.io/en/latest/miniconda.html.
 
 If you need some more installation instructions, have a look here:
-https://conda.io/docs/user-guide/install/index.html
+https://conda.io/projects/conda/en/latest/user-guide/install/index.html
 
 ### Install dependent packages
 
