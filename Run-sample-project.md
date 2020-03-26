@@ -13,7 +13,7 @@ Running the project is quite easy. If the installation was succesfull, the only 
 3. navigate to the folder where you downloaded the orthoseg project to: 
    `cd <orthoseg_direcory>` 
 4. run orthoseg, with the -s command line switch to download the sample_projects directory to your home folder and run the sample project(s): 
-   `python orthoseg.py -s`
+   `python orthoseg/orthoseg.py -s`
 
 Now "orthoseg" will start running the tasks as configured in [sample_projects/tasks.csv](https://github.com/theroggy/orthoseg/blob/master/sample_projects/tasks.csv). By default these are:
 1. action **load_images** for footballfields.ini: this action fills the image cache of the layer you want to use to find the subject in, in this example footballfields.
