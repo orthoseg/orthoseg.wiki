@@ -13,8 +13,12 @@ a new environment with the needed dependencies.
 
 The latest version of orthoseg should run if you use the same versions of the 
 dependencies it was tested on. 
-This is possible using the orthoseg.yml file in the project as explained here: 
-[Create environment from yml file](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file)
+This is possible using the orthoseg.yml file in the project. For this:
+1. clone/download the orthoseg project to your computer, eg. to c:\projects_github\orthoseg
+1. start an anaconda/miniconda prompt and run
+``` conda env create -f c:\projects_github\orthoseg\orthoseg.yml ```
+
+If you need more info about this, look here: [Create environment from yml file](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file)
 
 You can also install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors. The following commands will install the latest version of the dependencies of orthoseg:
 ```
