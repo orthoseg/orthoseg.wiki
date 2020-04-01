@@ -16,7 +16,9 @@ dependencies it was tested on.
 This is possible using the orthoseg.yml file in the project. For this:
 1. clone/download the orthoseg project to your computer, eg. to c:\projects_github\orthoseg
 1. start an anaconda/miniconda prompt and run
-``` conda env create -f c:\projects_github\orthoseg\orthoseg.yml ```
+``` 
+conda env create -f c:\projects_github\orthoseg\orthoseg.yml 
+```
 
 If you need more info about this, look here: [Create environment from yml file](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file)
 
