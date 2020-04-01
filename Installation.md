@@ -7,7 +7,7 @@ If you need some more installation instructions, have a look here:
 https://conda.io/projects/conda/en/latest/user-guide/install/index.html
 
 ### Download/clone orthoseg
-orthoseg is (at the moment) not packaged as a conda or pypi package yet. So you need to download or clone it yourself from this repository. The directory you download it to will be referred to as <orthoseg_path> further on.
+orthoseg is (at the moment) not packaged as a conda or pypi package yet. So you need to download or clone it yourself from this repository. The directory you download/clone it to will be referred to as <orthoseg_path> further on.
 
 ### Install dependent packages
 
