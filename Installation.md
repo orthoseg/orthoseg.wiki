@@ -25,5 +25,5 @@ You can also install the latest versions of the dependencies, but as orthoseg wa
 ```
 conda create --name orthoseg tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
-pip install segmentation-models   # No conda package available
+pip install geofile-ops segmentation-models   # No conda package available
 ```
