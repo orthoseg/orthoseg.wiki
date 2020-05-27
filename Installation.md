@@ -6,7 +6,7 @@ The installer for miniconda can be found here: https://docs.conda.io/en/latest/m
 If you need some more installation instructions, have a look here:
 https://conda.io/projects/conda/en/latest/user-guide/install/index.html
 
-### Install dependent packages
+### Install orthoseg + dependent packages
 
 Once you have conda installed, you can open a conda terminal window and create 
 a new environment with the needed dependencies. 
@@ -18,7 +18,7 @@ This is possible using the orthoseg.yml file in the project. For this, start an 
 conda env create -f <orthoseg_path>\orthoseg.yml 
 ```
 
-You can also install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors. The following commands will install the latest version of the dependencies of orthoseg + orthoseg:
+You can also install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this could result in errors. The following commands will install the latest version of orhoseg + its dependencies:
 ```
 conda create --name orthoseg tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
