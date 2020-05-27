@@ -5,5 +5,6 @@
 * [Create training data](https://github.com/theroggy/orthoseg/wiki/Create-training-data)
 * [Run train,predict,...](https://github.com/theroggy/orthoseg/wiki/Run-train,-predict,...-session)
 * Technical info
+  * [Installation for devs](https://github.com/theroggy/orthoseg/wiki/Installation-for-devs)
   * [Neural network comparison](https://github.com/theroggy/orthoseg/wiki/Neural-network-comparison)
     * [Unet](https://github.com/theroggy/orthoseg/wiki/unet)
