@@ -18,7 +18,7 @@ a new environment with the needed dependencies.
 
 These command will install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors:
 ```
-conda create --name orthoseg_dev tensorflow-gpu pillow rasterio geopandas owslib
+conda create --name orthosegdev tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
 pip install geofile-ops segmentation-models   # No conda package available
 ```
