@@ -16,16 +16,9 @@ orthoseg is (at the moment) not packaged as a conda or pypi package yet. So you 
 Once you have conda installed, you can open a conda terminal window and create 
 a new environment with the needed dependencies. 
 
-The latest version of orthoseg should run if you use the same versions of the 
-dependencies it was tested on. 
-This is possible using the orthoseg.yml file in the project. For this, start an anaconda/miniconda prompt and run
-``` 
-conda env create -f <orthoseg_path>\orthoseg.yml 
+These command will install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors:
 ```
-
-You can also install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors. The following commands will install the latest version of the dependencies of orthoseg:
-```
-conda create --name orthoseg tensorflow-gpu pillow rasterio geopandas owslib
+conda create --name orthoseg_dev tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
 pip install geofile-ops segmentation-models   # No conda package available
 ```
