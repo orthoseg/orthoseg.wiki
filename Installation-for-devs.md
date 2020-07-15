@@ -27,7 +27,7 @@ In general it is strongly recommended when using conda to install everything fro
 
 ***
 
-The following command will create a new environment, make conda-forge the default channel and install the needed dependencies.
+The following commands will create a new environment, make conda-forge the default channel and install the needed dependencies:
 ```
 conda create --name orthosegdev 
 conda activate orthosegdev
