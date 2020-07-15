@@ -20,5 +20,5 @@ These command will install the latest versions of the dependencies, but as ortho
 ```
 conda create --name orthosegdev tensorflow-gpu pillow rasterio geopandas owslib
 conda activate orthoseg
-pip install geofile-ops segmentation-models   # No conda package available
+pip install geofileops segmentation-models   # No conda package available
 ```
