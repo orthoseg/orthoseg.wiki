@@ -16,9 +16,23 @@ orthoseg is (at the moment) not packaged as a conda or pypi package yet. So you 
 Once you have conda installed, you can open a conda terminal window and create 
 a new environment with the needed dependencies. 
 
-These command will install the latest versions of the dependencies, but as orthoseg wasn't tested with these versions this can result in errors:
+Because the anaconda default channel lags behind in several of the important packages used, the conda-forge channel is used.
+
+
+***
+
+Remark
+
+In general it is strongly recommended when using conda to install everything from the same channel, eg. either defaults or conda-forge. Ending up with a mixture of packages from multiple channels for the dependencies of orthoseg can lead to import problems. At the time of writing I use the defaults channel, as it contains the newest version of tensorflow. See the conda-forge section on using multiple channels for more details.
+
+***
+
+The following command will create a new environment, make conda-forge the default channel and install the needed dependencies.
 ```
-conda create --name orthosegdev tensorflow-gpu pillow rasterio geopandas owslib
-conda activate orthoseg
-pip install geofileops segmentation-models   # No conda package available
+conda create --name orthosegdev 
+conda activate orthosegdev
+conda config --env --add channels conda-forge
+conda config --env --set channel_priority strict
+conda install python=3.8 pillow rasterio geopandas=0.8 pygeos owslib cudatoolkit=10.1 cudnn
+pip install "tensorflow>=2.2" "segmentation-models>=1.0" "geofileops>=0.0.4"   # No conda package available or -for tensorflow- no recent version
 ```
