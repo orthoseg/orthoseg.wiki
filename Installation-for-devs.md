@@ -34,5 +34,7 @@ conda activate orthosegdev
 conda config --env --add channels conda-forge
 conda config --env --set channel_priority strict
 conda install python=3.8 pillow rasterio geopandas=0.8 pygeos owslib cudatoolkit=10.1 cudnn
-pip install "tensorflow>=2.2" "segmentation-models>=1.0" "geofileops>=0.0.4"   # No conda package available or -for tensorflow- no recent version
+
+# For the following packages, no conda package is available or -for tensorflow- no recent version.
+pip install "tensorflow>=2.2" "segmentation-models>=1.0" "geofileops>=0.0.4"   
 ```
