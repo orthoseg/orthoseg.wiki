@@ -9,7 +9,7 @@ If you need some more installation instructions for miniconda, have a look [here
 
 Once you have conda installed, the easiest way to install orthoseg is to use the install_orthoseg scripts included in the project. These script will create a new conda environment, install all necessary dependencies and install orthoseg. 
 
-The install script, 'install_orthoseg.sh' can be downloaded here: https://github.com/theroggy/orthoseg/tree/master/install_scripts
+The install script, 'install_orthoseg.sh' can be downloaded here: https://github.com/orthoseg/orthoseg/tree/master/install_scripts
 
 If you want to install orthoseg without conda or,... you can look in the script to see the relevant dependencies.
 
