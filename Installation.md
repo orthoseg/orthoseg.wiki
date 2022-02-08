@@ -1,6 +1,6 @@
 ### Python package/environment manager
 
-As the scripts are written in Python, a package manager is needed to install the packages the scripts depend on. The rest of the installation manual assumes you use miniconda or anaconda and python 3.8+, but using pip and ideally a virtual environment manager is obviously possible as well. 
+As the scripts are written in Python, a package manager is needed to install the packages the scripts depend on. The rest of the installation manual assumes you use miniconda or anaconda and python 3.8+. Using pip and ideally a virtual environment manager is possible as well, but some dependencies are a bit more difficult to install without using conda. 
 The installer for miniconda can be found [here](https://docs.conda.io/en/latest/miniconda.html).
 
 If you need some more installation instructions for miniconda, have a look [here](https://conda.io/projects/conda/en/latest/user-guide/install/index.html).
