@@ -14,8 +14,8 @@ The following commands will:
 * install orthoseg (and the dependencies that are only available in pip)
 
 ```
-conda create --name orthosegdev 
-conda activate orthosegdev
+conda create --name orthoseg 
+conda activate orthoseg
 conda config --env --add channels conda-forge
 conda config --env --set channel_priority strict
 conda install python=3.9 pillow rasterio geofileops geopandas pygeos owslib cudatoolkit=11.1 cudnn
