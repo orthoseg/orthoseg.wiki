@@ -18,7 +18,7 @@ conda create --name orthoseg
 conda activate orthoseg
 conda config --env --add channels conda-forge
 conda config --env --set channel_priority strict
-conda install python=3.9 pillow rasterio geofileops geopandas pygeos owslib cudatoolkit=11.1 cudnn
+conda install -y python=3.9 geofileops owslib pillow pycron pyproj rasterio "cudatoolkit>=11.2,<11.3" cudnn h5py numpy
 pip install orthoseg
 ```
 
