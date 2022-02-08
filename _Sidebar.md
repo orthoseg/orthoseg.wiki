@@ -1,10 +1,10 @@
-[Home](https://github.com/theroggy/orthoseg/wiki)
-* [Installation](https://github.com/theroggy/orthoseg/wiki/Installation)
-* [Run sample project](https://github.com/theroggy/orthoseg/wiki/Run-sample-project)
-* [Prepare new project](https://github.com/theroggy/orthoseg/wiki/Prepare-new-project)
-* [Create training data](https://github.com/theroggy/orthoseg/wiki/Create-training-data)
-* [Run train,predict,...](https://github.com/theroggy/orthoseg/wiki/Run-train,-predict,...-session)
+[[Home|Home]]
+* [[Installation|Installation]]
+* [[Run sample project|Run-sample-project]]
+* [[Prepare new project|Prepare-new-project]]
+* [[Create training data|Create-training-data]]
+* [[Run train,predict,...|Run-train,-predict,...-session]]
 * Technical info
-  * [Installation for devs](https://github.com/theroggy/orthoseg/wiki/Installation-for-devs)
-  * [Neural network comparison](https://github.com/theroggy/orthoseg/wiki/Neural-network-comparison)
-    * [Unet](https://github.com/theroggy/orthoseg/wiki/unet)
+  * [[Installation for devs|Installation-for-devs]]
+  * [[Neural network comparison|Neural-network-comparison]]
+    * [[Unet|unet]]
