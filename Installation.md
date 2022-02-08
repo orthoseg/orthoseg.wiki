@@ -7,11 +7,22 @@ If you need some more installation instructions for miniconda, have a look [here
 
 ### Install orthoseg + dependent packages
 
-Once you have conda installed, the easiest way to install orthoseg is to use the install_orthoseg scripts included in the project. These script will create a new conda environment, install all necessary dependencies and install orthoseg. 
+The following commands will:
+* create a new environment
+* make conda-forge the default channel
+* install the dependencies that are available as conda packages
+* install orthoseg (and the dependencies that are only available in pip)
 
-The install script, 'install_orthoseg.sh' can be downloaded here: https://github.com/orthoseg/orthoseg/tree/master/install_scripts
+```
+conda create --name orthosegdev 
+conda activate orthosegdev
+conda config --env --add channels conda-forge
+conda config --env --set channel_priority strict
+conda install python=3.9 pillow rasterio geofileops pygeos owslib cudatoolkit=11.1 cudnn
+pip install orthoseg
+```
 
-If you want to install orthoseg without conda or,... you can look in the script to see the relevant dependencies.
+There are also some scripts available that do the same things, here: https://github.com/orthoseg/orthoseg/tree/master/install_scripts
 
 ***
 **Remarks** 
