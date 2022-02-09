@@ -8,7 +8,7 @@ It doesn't really matter where this directory is located, but these are examples
 * on linux: ~/orthoseg/projects 
 * on windows: c:/users/{username}/orthoseg/projects
 
-The easiest way to create it is by starting from a copy of the [sample_projects](../../tree/master/sample_projects) directory to the location you want + rename it to your wish.
+The easiest way to create it is by starting from a copy of the [sample_projects](../../tree/master/sample_projects) directory to eg. your personal "orthoseg" directory and rename it to "projects".
 This way your projects directory immediately contains:
 * an imagelayers.ini file (with sample content)
 * a project_defaults_overrule.ini file (with sample content)
