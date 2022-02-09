@@ -23,11 +23,11 @@ The basic structure of this configuration file is as follows: every section in t
 # In this file, the image layers we can use in segmentations are configured. 
 
 [BEFL-2019]
-# Configuration of the layer
+# Configuration info of this layer
 ...
 
 [BEFL-2020]
-# Configuration of the layer
+# Configuration info of this layer
 ...
 ```
 A more elaborate example that can be used as a template for the configuration can be found here: [[imagelayers.ini|../../blob/master/sample_projects/imagelayers.ini]].
