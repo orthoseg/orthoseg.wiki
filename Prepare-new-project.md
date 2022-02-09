@@ -8,7 +8,7 @@ It doesn't really matter where this directory is located, but these are examples
 * on linux: ~/orthoseg/projects 
 * on windows: c:/users/{username}/orthoseg/projects
 
-The easiest way to create it is by starting from a copy of the [[sample_projects|../../tree/master/sample_projects]] directory to the location you want + rename it to your wish.
+The easiest way to create it is by starting from a copy of the [sample_projects](../../tree/master/sample_projects) directory to the location you want + rename it to your wish.
 This way your projects directory immediately contains:
 * an imagelayers.ini file (with sample content)
 * a project_defaults_overrule.ini file (with sample content)
@@ -30,7 +30,7 @@ The basic structure of this configuration file is as follows: every section in t
 # Configuration info of this layer
 ...
 ```
-A more elaborate example that can be used as a template for the configuration can be found here: [[imagelayers.ini|../../blob/master/sample_projects/imagelayers.ini]].
+A more elaborate example that can be used as a template for the configuration can be found here: [imagelayers.ini](../../blob/master/sample_projects/imagelayers.ini).
 
 # 3. Project name
 
