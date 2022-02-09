@@ -4,9 +4,15 @@ A few technical steps need to be taken to prepare a new segmentation project.
 
 If this is your first orthoseg project, you need to prepare a directory where you want to put your orthoseg projects. In the rest of the documentation we'll refer to this directory as {projects_dir}.
 
-It doesn't really matter where this directory is located, but eg. ~/orthoseg/projects on linux, or c:/users/{username}/orthoseg/projects on windows could be suitable candidates as {projects_dir}.
+It doesn't really matter where this directory is located, but these are examples that can give you some inspiration:
+* on linux: ~/orthoseg/projects 
+* on windows: c:/users/{username}/orthoseg/projects
 
-The easiest way to create it is by starting from a copy of the [[sample_projects|https://github.com/orthoseg/orthoseg/tree/master/sample_projects]] directory to the location you want + rename it to your wish. This way your projects directory immediately contains the required imagelayers.ini and project_defaults_overrule.ini files. Additionaly, the "project_template" directory contains... a project template ;-).
+The easiest way to create it is by starting from a copy of the [[sample_projects|../../tree/master/sample_projects]] directory to the location you want + rename it to your wish.
+This way your projects directory immediately contains:
+* an imagelayers.ini file (with sample content)
+* a project_defaults_overrule.ini file (with sample content)
+* the "project_template" directory: the template for a new segmentation project
 
 # 2. Add the layer(s) you want to segment on to the image layer configuration
 
