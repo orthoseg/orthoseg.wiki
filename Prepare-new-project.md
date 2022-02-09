@@ -50,6 +50,7 @@ If the image layers you want to train/predict on aren't configured yet, configur
 The labels folder in the new project folder contains two .gpkg files where training examples can be added to as explained in the following page of this manual. The file names should have the following structure: 
 * {segment_subject}_{image_layer_name}_locations.gpkg 
 * {segment_subject}_{image_layer_name}_polygons.gpkg 
+
 If you want to create one segmentation with training examples based on multiple image layers, you can create a seperate pair of .gpkg files per image layer.
 
 # 8. Add project to tasks.csv file
