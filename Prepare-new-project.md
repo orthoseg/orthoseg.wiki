@@ -5,7 +5,7 @@ If this is your first orthoseg project, you need to prepare a directory where yo
 
 It doesn't really matter where this directory is located, but eg. ~/orthoseg/projects on linux, or c:/users/{username}/orthoseg/projects on windows could be suitable candidates as {projects_dir}.
 
-The easiest way to create it is by starting from a copy of the [[sample_projects|https://github.com/orthoseg/orthoseg/tree/master/sample_projects]] directory to the location you want + rename it to your wish. This way you projects directory immediately contains the required imagelayers.ini and project_defaults_overrule.ini files. Additionaly, the "project_template" directory contains... a project template ;-).
+The easiest way to create it is by starting from a copy of the [[sample_projects|https://github.com/orthoseg/orthoseg/tree/master/sample_projects]] directory to the location you want + rename it to your wish. This way your projects directory immediately contains the required imagelayers.ini and project_defaults_overrule.ini files. Additionaly, the "project_template" directory contains... a project template ;-).
 
 # 2. Project name
 Choose a new name for the segmentation project: par example 'greenhouses', 'trees', 'buildings',... In the rest of the manual the project name will be refered to with {segment_subject}.
