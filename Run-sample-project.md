@@ -5,18 +5,19 @@ It contains:
 * a sample of the basic configuration for a typical project
 * a sample of the default directory structure used by orthoseg
 
-Remark: the training data is as small as possible to give some results, but is not at all meant to offer a high quality detection.
+Remark: the training data is meant to show how the process works, not to give perfect results.
 
-Running the project is quite easy. If the installation was succesfull, the only thing you need to do is 
+Running the sample project is easy. If the orthoseg installation was successful, the following steps should do the trick: 
 1. start a conda command prompt
-2. activate the orthoseg environment: `conda activate orthoseg`
-3. navigate to the folder where you downloaded the orthoseg project to: 
-   `cd <orthoseg_direcory>` 
-4. run orthoseg, with the -s command line switch to download the sample_projects directory to your home folder and run the sample project(s): 
-   `python orthoseg/orthoseg.py -s`
+2. activate the orthoseg environment
+   `conda activate orthoseg`
+3. download the sample projects from orthoseg. You can specify the base location to download the sample projects to, but in this tutorial I'll assume "~" (= your home directory) for simplicity.
+    `orthoseg_load_sampleprojects ~`
+4. preload the images so they are ready to detect the football fields on, using the sample configurations file "footballfields.ini".
+   `orthoseg_load_images --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
+5. train a neural network to detect football fields.
+   `orthoseg_train --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
+6. detect the football fields.
+   `orthoseg_predict --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
 
-Now "orthoseg" will start running the tasks as configured in [sample_projects/tasks.csv](https://github.com/theroggy/orthoseg/blob/master/sample_projects/tasks.csv). By default these are:
-1. action **load_images** for footballfields.ini: this action fills the image cache of the layer you want to use to find the subject in, in this example footballfields.
-1. action **train** for footballfields.ini: this action will train a neural network using all default settings and using the training data in the directory [sample_projects/footballfields/labels](https://github.com/theroggy/orthoseg/tree/master/sample_projects/footballfields/labels)
-1. action **predict** for footballfields.ini: this action will perform a prediction (= segementation) on all images downloaded in step 1.
-1. action **postprocess** for footballfields.ini: this action will postprocess the predictions as some vector files. The results will be put in sample_projects/footballfields/result_vector
+Now, the directory ~/orthoseg/sample_projects/footballfields/output_vector will contain a .gpkg file with the football fields found.
