@@ -38,7 +38,7 @@ Choose a new name for the segmentation project: par example 'greenhouses', 'tree
 
 # 4. Prepare "project" directory
 
-For your new segementation project, make a copy of the "project_template" directory to {projects_dir} and rename it to {segment_subject}.
+For your new segmentation project, make a copy of the "project_template" directory to {projects_dir} and rename it to {segment_subject}.
 
 # 5. Prepare project settings
 
