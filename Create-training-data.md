@@ -7,7 +7,7 @@ The orthoseg training data is (by default) organized as follows. In your {projec
 * {segment_subject}_{image_layer_name}_locations.gpkg
 * {segment_subject}_{image_layer_name}_polygons.gpkg
 
-In the "locations" file you need to draw the bounding boxes of the images that will be downloaded and used as the images to train the detection on. In the "polygons" file you need to digitize the things you want to detect as polygons as shown in the screenshot below. The green square is the "location", the red rectangle is the "polygon" drawn to show where the football field is in the "location".
+In the "locations" file you need to draw the bounding boxes of the images that will be downloaded and used as the images to train the detection on. In the "polygons" file you need to digitize the things you want to detect as polygons as shown in the screenshot below. The green square is the "location", the red rectangle is the "polygon" drawn to show where the football field is in the "location". This training example will help the neural network to learn how a football field looks, but also that tennis fields are not to be detected...
 
 ![Digitize training data, location and polygon](https://github.com/orthoseg/orthoseg/blob/master/sample_projects/footballfields/img/screenshot_labels_footballfields.jpg) 
 
