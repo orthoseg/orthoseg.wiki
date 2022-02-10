@@ -3,7 +3,18 @@ You can use any GIS tool you want to create the training data, as long as it can
 
 Before you start digitizing examples, it is a good idea to put a definition of the subject you want to segment on paper, with a clear scope of things you want to include or want to exclude. While you are busy creating your training dataset this might still evolve based on examples you encounter and didn't think of at this stage, but as it is important that the training dataset is consequent, make sure the definition is/stays clear.
 
+The orthoseg training data is (by default) organized as follows. In your {project_dir} there is a directory called "labels". In this directory there should be 2 files per image layer that you want to use to base your training on:
+* {segment_subject}_{image_layer_name}_locations.gpkg
+* {segment_subject}_{image_layer_name}_polygons.gpkg
+
+In the "locations" file you need to draw the bounding boxes of the images that will be downloaded and used as the images to train the detection on. In the "polygons" file you need to digitize the things you want to detect as polygons as shown in the screenshot below. The green square is the "location", the red rectangle is the "polygon" drawn to show where the football field is in the "location".
+
+![Digitize training data, location and polygon](https://github.com/orthoseg/orthoseg/blob/master/sample_projects/footballfields/img/screenshot_labels_footballfields.jpg) 
+
+Remark: the exact size of the "location" drawn is - technically speaking - actually not important. Orthoseg will only use the bottom-left point and depending on the size of the training images specified in the configuration files it will determine the exact rectangle to use to create the training images. Nonetheless it is very useful to draw the square as precise as possible so it is clear for you for which area you need to digitize the "polygons".
+
 Creating training data is -in my experience- an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,... This way you can minimize the number of training samples you need to digitize/train on which can save a lot of time.
+
 So, the following steps need to be iterated over till you are happy with the results:
 
 # Search for good examples and add them to the training input
@@ -62,4 +73,4 @@ The following properties need to be filled out:
    * description (text): optional: a description of the feature digitized.
 
 # Run training + (optionally) a (full) prediction
-Instructions to run a train, predict,... session can be found [here](https://github.com/theroggy/orthoseg/wiki/Run-train,-predict,...-session).
+Instructions to run a train, predict,... session can be found [here](https://github.com/orthoseg/orthoseg/wiki/Run-train,-predict,...-session).
