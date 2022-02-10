@@ -22,28 +22,29 @@ There are different strategies possible to find good examples to add to the trai
 ## 1. On random locations
 For the initial examples, you can use an existing dataset to find relevant locations or just zoom to random locations distributed over the territory you want to segment. 
 
-## 2. Use the result of a previous training run 
+## 2. Use the vectorised result of a prediction on the entire territory
 
-If you already did a training run, you can use the current predictions on the training dataset and the predictions on a sample dataset to look for ways to improve the training data:
-1. Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough in the label data files. If errors are found, correct them in the relevant training data file. Remarks:
-   * If you open the directory with the predictions and set the view in eg. "Windows explorer" to "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
-   * The file names of the predictions are formatted this way: `<prediction_quality>_<x_min>_<y_min>_<x_max>_<y_max>_<nb_pix_x>_<nb_pix_y>_<image_type>.tif`
+If a run has been done on the entire territory, a vectorized file of the segmentation will be available. Using this, there are several options to look for new examples using it:
+1. Do overlays with existing datasets that can help to find missing examples.
+1. Check locations in a random way distributed on the territory to find segmentation errors.
+1. In the vector file of the segmentation result, a column "nbcoords" will be available. Order this column descending to find the polygons with the most points: often these polygons with many points are bad segmentations.
+
+## 3. Use the result of a previous training run 
+
+If you already did a training run, it is often useful to look for errors in the training data. After training, orthoseg will automatically run an "evaluation" prediction on all the images in the training, validation and test datasets. This won't be saved as a vector file, but these predictions will be saved as images in the following directories:
+  * {project_dir}/training/{traindata_version}/train/{segment_subject}_..._eval
+  * {project_dir}/training/{traindata_version}/validation/{segment_subject}_..._eval
+  * {project_dir}/training/{traindata_version}/test/{segment_subject}_..._eval
+
+Each of these directories is useful to look at in the following way:
+  * If you open the directory with the predictions and set the view in eg. "Windows explorer" to "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
+  * The file names of the predictions are formatted this way: `<prediction_quality>_<x_min>_<y_min>_<x_max>_<y_max>_<nb_pix_x>_<nb_pix_y>_<image_type>.tif`
       * <prediction_quality>: is the percentage overlap between the mask (as digitized in the training dataset) and the prediction, so examples with problems will have a small percentage overlap and will be shown first in the directory.
       * <x_min>,...: these are the coordinates of the location of the image. So if you want to correct a digitization of an image in eg. QGIS, you can: 
          1. copy/paste the <x_min>_<y_min> to the "coordinate" field the status bar (below) in QGIS
          2. replace the "_" by ","
          3. press the ENTER key, and you'll be in the right location.
       * <image_type>: 'mask' for the digitized mask, 'pred' for the prediction,...
-1. Check the predictions on the validation images the same way.
-1. If available, check the predictions on the test images
-1. Check the predictions on the "random" test images. These are especially useful to find false positives: locations that are segmented as being the "subject", but they are actually something else. Because there aren't masks available for them, these prediction file names are prefixed with the percentage of white pixels, so the ones with the biggest potential "false-positive" errors will be shown first.
-
-## 3. Use the vectorised result of a prediction on the entire territory
-
-If a run has been done on the entire territory, a vectorized file of the segmentation will be available. Using this, there are several options to look for new examples using it:
-1. Do overlays with existing datasets that can help to find missing examples.
-1. Check locations in a random way distributed on the territory to find segmentation errors.
-1. In the vector file of the segmentation result, a column "nbcoords" will be available. Order this column descending to find the polygons with the most points: often these polygons with many points are bad segmentations.
 
 ## 4. Add good examples found to the training dataset
 
