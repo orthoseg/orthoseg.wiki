@@ -11,8 +11,6 @@ In the "locations" file you need to draw the bounding boxes of the images that w
 
 ![Digitize training data, location and polygon](https://github.com/orthoseg/orthoseg/blob/master/sample_projects/footballfields/img/screenshot_labels_footballfields.jpg) 
 
-Remark: the exact size of the "location" drawn is - technically speaking - actually not important. Orthoseg will only use the bottom-left point and depending on the size of the training images specified in the configuration files it will determine the exact rectangle to use to create the training images. Nonetheless it is very useful to draw the square as precise as possible so it is clear for you for which area you need to digitize the "polygons".
-
 Creating training data is -in my experience- an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,... This way you can minimize the number of training samples you need to digitize/train on which can save a lot of time.
 
 So, the following steps need to be iterated over till you are happy with the results:
@@ -22,12 +20,12 @@ So, the following steps need to be iterated over till you are happy with the res
 There are different strategies possible to find good examples to add to the training input:
 
 ## 1. On random locations
-For the initial examples, you can use an existing dataset or just zoom to random locations distributed over the territory you want to segment. 
+For the initial examples, you can use an existing dataset to find relevant locations or just zoom to random locations distributed over the territory you want to segment. 
 
 ## 2. Use the result of a previous training run 
 
 If you already did a training run, you can use the current predictions on the training dataset and the predictions on a sample dataset to look for ways to improve the training data:
-1. Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough in the label data files. If errors are found, correct them in "{segment_subject}_{image_layer_name}_locations.gpkg" and/or "{segment_subject}_{image_layer_name}_polygons.gpkg" file. Remarks:
+1. Check the predictions on the train images to make sure there are no errors in the masks. Possibly there are features that aren't digitized precisely enough in the label data files. If errors are found, correct them in the relevant training data file. Remarks:
    * If you open the directory with the predictions and set the view in eg. "Windows explorer" to "large tiles", you will see the original image, followed by the mask and by the prediction, so you can easily compare them.
    * The file names of the predictions are formatted this way: `<prediction_quality>_<x_min>_<y_min>_<x_max>_<y_max>_<nb_pix_x>_<nb_pix_y>_<image_type>.tif`
       * <prediction_quality>: is the percentage overlap between the mask (as digitized in the training dataset) and the prediction, so examples with problems will have a small percentage overlap and will be shown first in the directory.
