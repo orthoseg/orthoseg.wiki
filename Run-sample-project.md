@@ -4,6 +4,7 @@ It contains:
 * a training dataset that can be used to train a network to detect football fields
 * a sample of the basic configuration for a typical project
 * a sample of the default directory structure used by orthoseg
+* a QGIS project file with the training data + aerial images that will be used to train the neural network + to detect football fields on
 
 Remark: the training data is meant to show how the process works, not to give perfect results.
 
