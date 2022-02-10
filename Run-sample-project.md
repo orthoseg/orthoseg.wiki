@@ -26,6 +26,9 @@ Running the sample project is easy. If the orthoseg installation was successful,
 
    `orthoseg_train --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
 
+   Remark: for the footballfields sample project, a pretrained neural network was downloaded in step orthoseg_load_sampleprojects to evade having to 
+   train it from scratch here. 
+
 6. detect the football fields.
 
    `orthoseg_predict --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
