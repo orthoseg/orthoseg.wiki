@@ -20,9 +20,10 @@ So, the following steps need to be iterated over till you are happy with the res
 There are different strategies possible to find good examples to add to the training input:
 
 ## 1. On random locations
+
 For the initial examples, you can use an existing dataset to find relevant locations or just zoom to random locations distributed over the territory you want to segment. 
 
-## 2. Use the vectorised result of a prediction on the entire territory
+## 2. Use the vectorized result of a prediction on the entire territory
 
 If a run has been done on the entire territory, a vectorized file of the segmentation will be available. Using this, there are several options to look for new examples using it:
 1. Do overlays with existing datasets that can help to find missing examples.
