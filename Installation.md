@@ -11,7 +11,7 @@ The following commands will:
 * create a new environment
 * make conda-forge the default channel
 * install the dependencies that are available as conda packages
-* install orthoseg (and the dependencies that are only available in pip)
+* install orthoseg using pip, as orthoseg and some dependencies are not available as a conda package
 
 ```
 conda create --name orthoseg 
