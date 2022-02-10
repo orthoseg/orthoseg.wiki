@@ -6,7 +6,7 @@ It contains:
 * a sample of the default directory structure used by orthoseg
 * a QGIS project file with the training data + aerial images that will be used to train the neural network + to detect football fields on
 
-Remark: the training data is meant to show how the process works, not to give perfect results.
+Remark: the training data included is meant to show how the process works, not to give perfect results.
 
 Running the sample project is easy. If the orthoseg installation was successful, the following steps should do the trick: 
 1. start a conda command prompt
