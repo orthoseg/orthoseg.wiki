@@ -6,4 +6,7 @@ Interesting pages I found in this search are the following:
 
 This is an overview of the different deep neural netwerks I looked into and/or tested.
 
-[Unet](https://github.com/theroggy/auto_segment/wiki/unet)
+* [[Unet|unet]]
+* [[inceptionresnetv2|inceptionresnetv2]]
+
+Based on the tests I did, inceptionresnetv2 gives the best results, so I always use it as backbone for image segmentations.
