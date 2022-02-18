@@ -21,7 +21,7 @@ orthoseg_train --config {project_dir}{segment_subject}.ini
 ```
 orthoseg_predict --config {project_dir}{segment_subject}.ini
 ```
-After this completes, the directory {project_dir}/output_vector will contain a .gpkg file with the football fields found.
+After this completes, the directory {project_dir}/output_vector will contain a .gpkg file with the features found.
 
 Of course it is also possible to script this in your scripting language of choice to automate this further...
 
