@@ -5,23 +5,23 @@ If you ran the sample project, these steps will look very familiar:
 
 1. start a conda command prompt
 
-1. activate the orthoseg environment with
-```
-conda activate orthoseg
-```
+2. activate the orthoseg environment with
+   ```
+   conda activate orthoseg
+   ```
 1. preload the images so they are ready to detect your {segment_subject} on, using the configuration file "{project_dir}{segment_subject}.ini".
-```
-orthoseg_load_images --config {project_dir}{segment_subject}.ini
-```
+   ```
+   orthoseg_load_images --config {project_dir}{segment_subject}.ini
+   ```
 1. train a neural network to detect football fields.
-```
-orthoseg_train --config {project_dir}{segment_subject}.ini
-```
+   ```
+   orthoseg_train --config {project_dir}{segment_subject}.ini
+   ```
 1. detect the football fields.
-```
-orthoseg_predict --config {project_dir}{segment_subject}.ini
-```
-After this completes, the directory {project_dir}/output_vector will contain a .gpkg file with the features found.
+   ```
+   orthoseg_predict --config {project_dir}{segment_subject}.ini
+   ```
+   After this completes, the directory {project_dir}/output_vector will contain a .gpkg file with the features found.
 
 Of course it is also possible to script this in your scripting language of choice to automate this further...
 
