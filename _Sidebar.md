@@ -8,3 +8,4 @@
   * [[Installation for devs|Installation-for-devs]]
   * [[Neural network comparison|Neural-network-comparison]]
     * [[Unet|unet]]
+    * [[inceptionresnetv2|inceptionresnetv2]]
