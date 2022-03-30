@@ -35,7 +35,7 @@ Running the sample project is easy. If the orthoseg installation was successful,
 
 Now, the directory ~/orthoseg/sample_projects/footballfields/output_vector will contain a .gpkg file with the football fields found.
 
-An interesting exercise might be to detect football fields on another layer (on another location). To get reasonable results, this should be a layer with 0.25 meter pixel size, as this was the pixel size the footballfields detection was trained on. It's best to first read [Prepare-new-project](../../wiki/Prepare-new-project) for some background information and then you could try the following steps:
+An interesting exercise might be to detect football fields on another layer (on another location). To get reasonable results, this should be a layer with 0.25 meter pixel size, as this was the pixel size the footballfields detection was trained on. It's best to first read [Prepare-new-project](https://github.com/orthoseg/orthoseg/wiki/Prepare-new-project) for some background information and then you could try the following steps:
 1. add the layer you want to predict on to the imagelayer.ini config file 
 2. change the "predict image_layer" in the footballfields.ini config file
 ```
