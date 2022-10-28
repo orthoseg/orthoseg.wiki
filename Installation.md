@@ -20,8 +20,6 @@ conda install -y python=3.9 geofileops owslib pillow pycron pyproj rasterio "cud
 pip install orthoseg
 ```
 
-There are also some scripts available that do the same things, here: https://github.com/orthoseg/orthoseg/tree/master/install_scripts
-
 ***
 **Remarks** 
 
