@@ -34,5 +34,5 @@ conda config --env --set channel_priority strict
 conda install -y python=3.9 geofileops owslib pillow pycron pyproj rasterio "cudatoolkit>=11.2,<11.3" cudnn h5py numpy
 
 # For the following packages, no conda package is available or -for tensorflow- no recent version.
-pip install "tensorflow>=2.5,<2.9" "segmentation-models>=1.0,<1.1" "geofileops>=0.3,<0.4"   
+pip install "tensorflow>=2.5,<2.9" "segmentation-models>=1.0,<1.1"
 ```
