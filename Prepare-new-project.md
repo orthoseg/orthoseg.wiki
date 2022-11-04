@@ -1,8 +1,8 @@
 A few technical steps need to be taken to prepare a new segmentation project.
 
-# 1. Prepare "projects" directory (only once)
+# 1. Only once: prepare "projects" directory
 
-If this is your first orthoseg project, you need to prepare a directory where you want to put your orthoseg projects. In the rest of the documentation we'll refer to this directory as {projects_dir}.
+If this is your very first orthoseg project, you need to prepare a directory where you want to put your orthoseg projects. In the rest of the documentation we'll refer to this directory as {projects_dir}.
 
 It doesn't really matter where this directory is located, but these are examples that can give you some inspiration:
 * on linux: ~/orthoseg/projects 
