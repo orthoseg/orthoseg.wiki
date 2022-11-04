@@ -7,15 +7,15 @@ More info + installers for miniforge can be found [here](https://github.com/cond
 
 The following commands will:
 * create a new environment
-* make conda-forge the default channel (not needed if you use miniforge, as conda-forge is automatically th default channel in this case)
+* optional: make conda-forge the default channel: only needed if you use miniconda/anaconda. If you use miniforge, conda-forge is automatically the default channel.
 * install the dependencies that are available as conda packages
-* install orthoseg using pip, as orthoseg and some dependencies are not available as a conda package
+* install orthoseg using pip, as orthoseg (and some other dependencies) are not available as a conda package
 
 ```
 conda create --name orthoseg 
 conda activate orthoseg
-conda config --env --add channels conda-forge
-conda config --env --set channel_priority strict
+# conda config --env --add channels conda-forge
+# conda config --env --set channel_priority strict
 conda install -y python=3.9 geofileops owslib pillow pycron pyproj rasterio "cudatoolkit>=11.2,<11.3" cudnn h5py numpy
 pip install orthoseg
 ```
