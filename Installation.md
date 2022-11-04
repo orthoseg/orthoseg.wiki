@@ -23,7 +23,7 @@ pip install orthoseg
 ***
 **Remarks** 
 
-1. In general it is strongly recommended when using conda to install everything from the same channel, eg. either defaults or conda-forge. Ending up with a mixture of packages from multiple channels for the dependencies of orthoseg can lead to import problems. The install script will setup the environment so dependencies will maximally be installed from conda-forge.
+1. In general it is strongly recommended when using conda to install everything from the same channel, eg. either defaults or conda-forge. Ending up with a mixture of packages from multiple channels for the dependencies of orthoseg can lead to import problems. 
 See the [conda-forge section on using multiple channels](http://conda-forge.org/docs/user/tipsandtricks.html#using-multiple-channels) for more details.
-2. The installation scripts were - even though they are bash scripts - tested only on windows, but normally they should work on linux as well. To be able to run them on windows, the easiest is to install ["GitHub Desktop"](https://desktop.github.com/)
+
 ***
