@@ -16,7 +16,7 @@ The following commands will create a new environment and install the needed depe
 conda create --name orthosegdev 
 conda activate orthosegdev
 conda install -y python=3.10 geofileops owslib pillow pycron pyproj rasterio "cudatoolkit>=11.2,<11.3" cudnn h5py numpy
-conda install -y flake8 black pytest pytest-sort
+conda install -y flake8 black pytest pytest-order
 
 # For the following packages, no conda package is available or -for tensorflow- no recent version.
 pip install "tensorflow>=2.5,<2.9" "segmentation-models>=1.0,<1.1"
