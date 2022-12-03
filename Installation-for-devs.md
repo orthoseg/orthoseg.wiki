@@ -32,7 +32,7 @@ conda activate orthosegdev
 conda config --env --add channels conda-forge
 conda config --env --set channel_priority strict
 conda install -y python=3.9 geofileops owslib pillow pycron pyproj rasterio "cudatoolkit>=11.2,<11.3" cudnn h5py numpy
-conda install -y flake8 black
+conda install -y flake8 black pytest pytest-sort
 
 # For the following packages, no conda package is available or -for tensorflow- no recent version.
 pip install "tensorflow>=2.5,<2.9" "segmentation-models>=1.0,<1.1"
