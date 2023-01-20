@@ -18,34 +18,34 @@ Running the sample project is easy. If the orthoseg installation was successful,
 
     `orthoseg_load_sampleprojects ~`
 
-4. preload the images so they are ready to detect the football fields on, using the sample configurations file "footballfields.ini".
+4. preload the images so they are ready to detect the football fields on, using the sample configurations file "footballfields.ini_BEFL-2019".
    
-    `orthoseg_load_images --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
+    `orthoseg_load_images --config ~/orthoseg/sample_projects/footballfields/footballfields_BEFL-2019.ini`
 
 5. train a neural network to detect football fields.
 
-   `orthoseg_train --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
+   `orthoseg_train --config ~/orthoseg/sample_projects/footballfields/footballfields_BEFL-2019.ini`
 
    Remark: for the footballfields sample project, a pretrained neural network was downloaded in step orthoseg_load_sampleprojects to evade having to 
    train it from scratch here. 
 
 6. detect the football fields.
 
-   `orthoseg_predict --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
+   `orthoseg_predict --config ~/orthoseg/sample_projects/footballfields/footballfields_BEFL-2019.ini`
 
 Now, the directory ~/orthoseg/sample_projects/footballfields/output_vector will contain a .gpkg file with the football fields found.
 
 An interesting exercise might be to detect football fields on another layer (on another location). To get reasonable results, this should be a layer with 0.25 meter pixel size, as this was the pixel size the footballfields detection was trained on. It's best to first read [Prepare-new-project](https://github.com/orthoseg/orthoseg/wiki/Prepare-new-project) for some background information and then you could try the following steps:
 1. add the layer you want to predict on to the imagelayer.ini config file 
-2. change the "predict image_layer" in the footballfields.ini config file
+2. make a copy of footballfields_BEFL-2019.ini and change the "predict image_layer" parameter in the file to point to the new layer
 ```
 [predict]
 image_layer = BEFL-2019
 ```
 3. run orthoseg_load_images to prepare the layer to predict on
 
-   `orthoseg_load_images --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
+   `orthoseg_load_images --config ~/orthoseg/sample_projects/footballfields/footballfields_BEFL-2019.ini`
 
 4. run the detection again.
 
-   `orthoseg_predict --config ~/orthoseg/sample_projects/footballfields/footballfields.ini`
+   `orthoseg_predict --config ~/orthoseg/sample_projects/footballfields/footballfields_BEFL-2019.ini`
