@@ -14,8 +14,8 @@ The following commands will:
 ```
 conda create --name orthoseg 
 conda activate orthoseg
-# conda config --env --add channels conda-forge
-# conda config --env --set channel_priority strict
+conda config --env --add channels conda-forge
+conda config --env --set channel_priority strict
 conda install -y python=3.10 pip fiona gdown geofileops geopandas h5py numpy owslib pillow pycron pygeos pyproj rasterio "cudatoolkit>=11.2,<11.3" cudnn 
 pip install orthoseg
 ```
