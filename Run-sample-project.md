@@ -22,12 +22,10 @@ Running the sample project is easy. If the orthoseg installation was successful,
    
     `orthoseg_load_images --config ~/orthoseg/sample_projects/footballfields/footballfields_BEFL-2019.ini`
 
-5. train a neural network to detect football fields.
+5. for the footballfields sample project, a pretrained neural network was downloaded in step orthoseg_load_sampleprojects to avoid having to 
+   train it. But, normally you would now train the neural network with the following command.
 
    `orthoseg_train --config ~/orthoseg/sample_projects/footballfields/footballfields_BEFL-2019.ini`
-
-   Remark: for the footballfields sample project, a pretrained neural network was downloaded in step orthoseg_load_sampleprojects to avoid having to 
-   train it from scratch here. 
 
 6. detect the football fields.
 
