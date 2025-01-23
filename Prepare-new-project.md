@@ -66,11 +66,7 @@ The labels folder in the new project folder contains two .gpkg files where train
 
 If you want to create one segmentation with training examples based on multiple image layers, you can create a seperate pair of .gpkg files per image layer.
 
-# 8. Add project to tasks.csv file
-
-The tasks.csv file contains a list of the orthseg tasks you want to be able to run. Copy the tasks from the footballfields sample project and change the path to the projectsettings file. How to run tasks will be explained in [[Run train, predict,... session|Run-train,-predict,...-session]].
-
-# 9. Prepare GIS project
+# 8. Prepare GIS project
 
 Start your prefered GIS application (eg. QGIS), and create a new project. Add the .gpkg files from the labels directory and add the layers you want to digitize the training examples on (eg. BEFL-2019). 
 It is practical to create a layer group per image layer you want to train data on with:
