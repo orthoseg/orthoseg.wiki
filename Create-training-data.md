@@ -9,7 +9,7 @@ The orthoseg training data is (by default) organized as follows. In your {projec
 
 In the "locations" file you need to draw the bounding boxes of the images that will be downloaded and used as the images to train the detection on. In the "polygons" file you need to digitize the things you want to detect as polygons as shown in the screenshot below. The green square is the "location", the red rectangle is the "polygon" drawn to show where the football field is in the "location". This training example will help the neural network to learn how a (part of a) football field looks, but also that tennis fields are not to be detected...
 
-![Digitize training data, location and polygon](https://github.com/orthoseg/orthoseg/blob/master/sample_projects/footballfields/img/screenshot_labels_footballfields.jpg) 
+![Digitize training data, location and polygon](https://raw.githubusercontent.com/orthoseg/orthoseg/refs/heads/main/sample_projects/footballfields/img/screenshot_labels_footballfields.jpg)
 
 Creating training data is -in my experience- an iterative process. You add some samples to the training dataset, you evaluate the results, add some more,... This way you can minimize the number of training samples you need to digitize/train on which can save a lot of time.
 
